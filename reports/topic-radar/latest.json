@@ -1,44 +1,44 @@
 {
-  "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:31:06.809Z",
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T01:47:34.795Z",
   "model": "gpt-5.6-luna",
-  "responseId": "resp_0286bb3781deef75006b2259f0855487d2a3de18a0b18e1628",
-  "noveltyResponseId": "resp_0d88748a4fac5aa8006b225a2f2dd087d28c9c911fd12f6205",
+  "responseId": "resp_0bd1584c71d0c129006b233ed2ab9887d1a156d6f82104ff44",
+  "noveltyResponseId": "resp_00a0a53185ef8da2006b233f16d7c887d18cd6839f8f1758f4",
   "usage": {
-    "inputTokens": 65896,
-    "outputTokens": 6815,
-    "totalTokens": 72711,
+    "inputTokens": 66437,
+    "outputTokens": 7483,
+    "totalTokens": 73920,
     "analysis": {
-      "input_tokens": 60064,
+      "input_tokens": 60658,
       "input_tokens_details": {
-        "cache_write_tokens": 27453,
+        "cache_write_tokens": 27422,
         "cache_write_tokens_details": {
           "ttl_12h_tokens": 0,
-          "ttl_30m_tokens": 27453
+          "ttl_30m_tokens": 27422
         },
         "cached_tokens": 0
       },
-      "output_tokens": 6102,
+      "output_tokens": 6407,
       "output_tokens_details": {
-        "reasoning_tokens": 1006
+        "reasoning_tokens": 1250
       },
-      "total_tokens": 66166
+      "total_tokens": 67065
     },
     "noveltyAudit": {
-      "input_tokens": 5832,
+      "input_tokens": 5779,
       "input_tokens_details": {
-        "cache_write_tokens": 5829,
+        "cache_write_tokens": 5776,
         "cache_write_tokens_details": {
           "ttl_12h_tokens": 0,
-          "ttl_30m_tokens": 5829
+          "ttl_30m_tokens": 5776
         },
         "cached_tokens": 0
       },
-      "output_tokens": 713,
+      "output_tokens": 1076,
       "output_tokens_details": {
-        "reasoning_tokens": 155
+        "reasoning_tokens": 516
       },
-      "total_tokens": 6545
+      "total_tokens": 6855
     }
   },
   "signals": [
@@ -51,18 +51,18 @@
       "channel": "rss"
     },
     {
-      "title": "\"안 찾아가면 국고로 귀속\"… 이번 달 마감되는 숨은 정부 환급금 4종 - 케이트렌디뉴스",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56S0VLb1E0YXRpRXhQd0pRcVo5N2Mza2ZvN1JSZUxHTDhnbE5qU21xTnFYaGZsSFhUSnVVaWp6aExsVkoxcDlrdXhmWUNndVh2bGNzRi1Bdm1RcExfU1RmekpOTTY2dHQ3c25XRGhfUTE?oc=5",
-      "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
-      "source": "케이트렌디뉴스",
-      "query": "정부 지원금 신청 환급 세금 2026",
-      "channel": "rss"
-    },
-    {
       "title": "삼성전자 ‘감사 이벤트’ 놓쳤어도…30만원 환급에 세금 공제 ‘알뜰팁’ 있다 [세테크] - 서울신문",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CQmdPaXhTY0ZwWGZJSEZBajZiQ3BlUTdjVzRRLUhQcmhoRWRzS1RZazd5Nl91UjAxUF81S3lNOW5fbjJpSW9weVBGRnZQSkVNTDM4RjNRSlU1YnA0MUgyem9TT1I0ZVdtZzNUZ3BRS19vcndaOWc?oc=5",
       "publishedAt": "Mon, 03 Aug 2026 07:00:00 GMT",
       "source": "서울신문",
+      "query": "정부 지원금 신청 환급 세금 2026",
+      "channel": "rss"
+    },
+    {
+      "title": "\"안 찾아가면 국고로 귀속\"… 이번 달 마감되는 숨은 정부 환급금 4종 - 케이트렌디뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56S0VLb1E0YXRpRXhQd0pRcVo5N2Mza2ZvN1JSZUxHTDhnbE5qU21xTnFYaGZsSFhUSnVVaWp6aExsVkoxcDlrdXhmWUNndVh2bGNzRi1Bdm1RcExfU1RmekpOTTY2dHQ3c25XRGhfUTE?oc=5",
+      "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
+      "source": "케이트렌디뉴스",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -83,18 +83,18 @@
       "channel": "rss"
     },
     {
-      "title": "2026년부터 이렇게 달라집니다: 새로운 금융·복지·노동 정책 26가지 - 토스피드",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kdzZqbUtRV2JLY29ONTVvSUlQX2h4NFd2amUzanV5OTdaY0VIcTRUQ0JGSUVUYlVpa19lR1dYYzBBcXVRS0E3TVN0UVM5Uy13eDZEVms2bkc2Sk5RbkhJ?oc=5",
-      "publishedAt": "Tue, 13 Jan 2026 08:00:00 GMT",
-      "source": "토스피드",
-      "query": "정부 지원금 신청 환급 세금 2026",
-      "channel": "rss"
-    },
-    {
       "title": "임신 중 받은 출산지원금도 비과세 추진… 정부, 혼인·출산 세제 지원 확대 - 베이비뉴스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBqeXZqLUhwaEp4Q29SUl9kVVlWVDN1UnZxMzJ4YU9OZ1lzQTlHTjRpVVJybzlGMDdPT19sRjV0UFZVZ1RoUHlPSWJfanJnc1F5b29rQUtEVnllbkk5R05pX1lLLU10UDVOOVNnbg?oc=5",
       "publishedAt": "Tue, 04 Aug 2026 07:00:00 GMT",
       "source": "베이비뉴스",
+      "query": "정부 지원금 신청 환급 세금 2026",
+      "channel": "rss"
+    },
+    {
+      "title": "2026년부터 이렇게 달라집니다: 새로운 금융·복지·노동 정책 26가지 - 토스피드",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kdzZqbUtRV2JLY29ONTVvSUlQX2h4NFd2amUzanV5OTdaY0VIcTRUQ0JGSUVUYlVpa19lR1dYYzBBcXVRS0E3TVN0UVM5Uy13eDZEVms2bkc2Sk5RbkhJ?oc=5",
+      "publishedAt": "Tue, 13 Jan 2026 08:00:00 GMT",
+      "source": "토스피드",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -139,14 +139,6 @@
       "channel": "rss"
     },
     {
-      "title": "2026년 세제개편안 | 청년 자산 형성 지원해요 - KB Think",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZHVlYmFKbk1Dd1VYM3EyYmNTY0xuZnFvdnZQVFFSQlB5RExFNzdyVXBvaG9IdElweHFwdmJCN1A5ZzRmenNZVlc3SVdrTmNHQzBDUGYxZzJaYTFVR3BZLTNVUmRYT0k?oc=5",
-      "publishedAt": "Tue, 11 Aug 2026 07:00:00 GMT",
-      "source": "KB Think",
-      "query": "정부 지원금 신청 환급 세금 2026",
-      "channel": "rss"
-    },
-    {
       "title": "“나도 돌려받을 세금이 있을까?”…12월부터 민간 앱에서 지방세 환급금 찾는다 - 용인신문",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuMVd4M29lbmstSjIyUkhuZ0dTVHFVbHNwQURtUUgxd2RTYU5jLW9HeTJad3VJV3ROZmRPS25pb1h1N29HMUlQWFVSUjNUUnFiaTdFX2ozWFJZMUM5S215NjJIQnY?oc=5",
       "publishedAt": "Mon, 26 Oct 2026 07:00:00 GMT",
@@ -155,10 +147,10 @@
       "channel": "rss"
     },
     {
-      "title": "[2026년]청년미래적금 연 16.9% 실화? - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IU3BHVGMxaERJb2NnNjFEdFpCSVc3bFBrTGF3clBzdXUyX1Fnbk85QkdMSDdmMlJ0aGV5cFNxdlpIV3hDNllFZg?oc=5",
-      "publishedAt": "Thu, 02 Apr 2026 06:45:47 GMT",
-      "source": "브런치",
+      "title": "2026년 세제개편안 | 청년 자산 형성 지원해요 - KB Think",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZHVlYmFKbk1Dd1VYM3EyYmNTY0xuZnFvdnZQVFFSQlB5RExFNzdyVXBvaG9IdElweHFwdmJCN1A5ZzRmenNZVlc3SVdrTmNHQzBDUGYxZzJaYTFVR3BZLTNVUmRYT0k?oc=5",
+      "publishedAt": "Tue, 11 Aug 2026 07:00:00 GMT",
+      "source": "KB Think",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -167,6 +159,14 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04R2VybFpiNFR5ZFBjaGhsTlBSNTBRNGhSODItd3M4dW1ibjU1ck14cmRYOVYxNW1IZHdVZnh2QncyU1BnZ3hjS2dtYTdQQjM1TEpUaHpB?oc=5",
       "publishedAt": "Sun, 14 Jun 2026 07:00:00 GMT",
       "source": "고향사랑기부제 위기브",
+      "query": "정부 지원금 신청 환급 세금 2026",
+      "channel": "rss"
+    },
+    {
+      "title": "[2026년]청년미래적금 연 16.9% 실화? - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5IU3BHVGMxaERJb2NnNjFEdFpCSVc3bFBrTGF3clBzdXUyX1Fnbk85QkdMSDdmMlJ0aGV5cFNxdlpIV3hDNllFZg?oc=5",
+      "publishedAt": "Thu, 02 Apr 2026 06:45:47 GMT",
+      "source": "브런치",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -227,10 +227,10 @@
       "channel": "rss"
     },
     {
-      "title": "2026 에너지바우처 겨울 난방비 지원: 신청 조건·금액과 등유·LPG 추가 지원 - 고향사랑기부제 위기브",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGdkt2LVNfNWFmN3J0N3YxdmhmdDNxS01CbGp0SDFIa3lSYzh4MHI2TW1pZlJZdFNlRzUwcXNRRjBkczkyb0NQY0dzUnYwNWhZOU1kVTRn?oc=5",
-      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "source": "고향사랑기부제 위기브",
+      "title": "새해 정부 환급금, 얼마나 늘어날까 - 밴쿠버 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9iODF2aUI3c1VESHgxYXp0RG0ySWtwcjJQSWZ5Q2REaTFld3IyQmYzeXIzVGlUb3lZOVhLMFVjSTJNTFVJWkhOYlRB?oc=5",
+      "publishedAt": "Fri, 02 Jan 2026 08:00:00 GMT",
+      "source": "밴쿠버 조선일보",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -243,10 +243,10 @@
       "channel": "rss"
     },
     {
-      "title": "새해 정부 환급금, 얼마나 늘어날까 - 밴쿠버 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9iODF2aUI3c1VESHgxYXp0RG0ySWtwcjJQSWZ5Q2REaTFld3IyQmYzeXIzVGlUb3lZOVhLMFVjSTJNTFVJWkhOYlRB?oc=5",
-      "publishedAt": "Fri, 02 Jan 2026 08:00:00 GMT",
-      "source": "밴쿠버 조선일보",
+      "title": "2026 에너지바우처 겨울 난방비 지원: 신청 조건·금액과 등유·LPG 추가 지원 - 고향사랑기부제 위기브",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBGdkt2LVNfNWFmN3J0N3YxdmhmdDNxS01CbGp0SDFIa3lSYzh4MHI2TW1pZlJZdFNlRzUwcXNRRjBkczkyb0NQY0dzUnYwNWhZOU1kVTRn?oc=5",
+      "publishedAt": "Mon, 16 Nov 2026 08:00:00 GMT",
+      "source": "고향사랑기부제 위기브",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -259,14 +259,6 @@
       "channel": "rss"
     },
     {
-      "title": "아이 둘이면 연 30만원 세금 덜 낸다… 2026년 바뀌는 세금·연금 계산표 - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jbDJtaHE3bzlVblNCMXFKMGs1X2xEa2pFanlUTTNYT00zTUpEOUVnS0ZoaG1MZVV0VE1RS3RBMmFwZGRLWk12RjBoZk1wLWN0NUowbXhYNy1qZGFQUXVhY2x5dHBObkpBLWZ5cjV30gFzQVVfeXFMUFl3eTEtdVJMMDVhdTc2SlJQNHVJMjVlM2gxMUlUeGZ5U3BWRllkbDlSVW5kMVdhSlBOMGhHS19XOGxJY3F1bGNLS0FvR19hUUw0U19Lb2JZaC1QMkIycXJVRmFycVQ0R2FLQzFEbzRTRWk2aw?oc=5",
-      "publishedAt": "Wed, 31 Dec 2025 08:00:00 GMT",
-      "source": "한국일보",
-      "query": "정부 지원금 신청 환급 세금 2026",
-      "channel": "rss"
-    },
-    {
       "title": "삼쩜삼, 환급 중심으로 앱 전면 개편…월세 계약서 AI 점검도 - 머니투데이",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA3UHdVRjIyb1o1OU5DRHhubmplUzZxejFOLTFsandvTzZKY2dEbmdxWWJCNDRTX1Z3Z2h4eS00NXRoaDFKV3J6VEFINnhlbk8xU0VNS2N0d2xkSWJSc3VWbGY1VUw2M1JlY2fSAW9BVV95cUxNUlMxX21FLUJ6WTlsaThoT3ZXWXVSdjlxQ2VsZzYyVHdCb2d6d0d3UVNlc0dUUTludkxtRVMwWTBCdTMtRkhlejk5SnNQem45SFBETmhuYmpnZDVQWUU1cm5wV3ZXanBncVpxU0NPMG8?oc=5",
       "publishedAt": "Thu, 19 Nov 2026 08:00:00 GMT",
@@ -275,18 +267,10 @@
       "channel": "rss"
     },
     {
-      "title": "모바일인덱스 인사이트 - 브런치",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aLXlrM19GbkZRSFQzVFMxbU1Palljd3R5eDdScm9ISGxwZGt2QTlYalRDajY3QjFMRzE3WmJXel9MSkoxeV9La1N0WTl5eTRUVVE?oc=5",
-      "publishedAt": "Tue, 23 Jun 2026 07:00:00 GMT",
-      "source": "브런치",
-      "query": "정부 지원금 신청 환급 세금 2026",
-      "channel": "rss"
-    },
-    {
-      "title": "KB국민은행, 독립 사내벤처 1호 ㈜택스티넘 ‘환급나라’서비스 정식 오픈 - 데일리환경",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OcG1kTVdlNEx3RjZ2WDJDWElDcENYV21VVjV2Q2dmN0FPeUtQVnhySl8xdVlYbFl6WUdLTm9OQjFQZGZJUGZaWGhmSTNkQjZEbmpDUTJVWG1vM3JuY2hPS3hpdw?oc=5",
-      "publishedAt": "Thu, 20 Feb 2025 08:00:00 GMT",
-      "source": "데일리환경",
+      "title": "아이 둘이면 연 30만원 세금 덜 낸다… 2026년 바뀌는 세금·연금 계산표 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jbDJtaHE3bzlVblNCMXFKMGs1X2xEa2pFanlUTTNYT00zTUpEOUVnS0ZoaG1MZVV0VE1RS3RBMmFwZGRLWk12RjBoZk1wLWN0NUowbXhYNy1qZGFQUXVhY2x5dHBObkpBLWZ5cjV30gFzQVVfeXFMUFl3eTEtdVJMMDVhdTc2SlJQNHVJMjVlM2gxMUlUeGZ5U3BWRllkbDlSVW5kMVdhSlBOMGhHS19XOGxJY3F1bGNLS0FvR19hUUw0U19Lb2JZaC1QMkIycXJVRmFycVQ0R2FLQzFEbzRTRWk2aw?oc=5",
+      "publishedAt": "Wed, 31 Dec 2025 08:00:00 GMT",
+      "source": "한국일보",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -295,6 +279,14 @@
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05d01qR09FNkFFS1hGTUJrOW4yVWxPN2ZfbEZ2YXVDMU9ES2NtbmxFdzRlRVVEQXNiajhHZjZCaW8yOTNyaTJMSWpqeGI5VlZrOUlXMnRDY3JQWUloNUFwejNuNlI2eG8?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 02:53:00 GMT",
       "source": "지데일리",
+      "query": "정부 지원금 신청 환급 세금 2026",
+      "channel": "rss"
+    },
+    {
+      "title": "KB국민은행, 독립 사내벤처 1호 ㈜택스티넘 ‘환급나라’서비스 정식 오픈 - 데일리환경",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OcG1kTVdlNEx3RjZ2WDJDWElDcENYV21VVjV2Q2dmN0FPeUtQVnhySl8xdVlYbFl6WUdLTm9OQjFQZGZJUGZaWGhmSTNkQjZEbmpDUTJVWG1vM3JuY2hPS3hpdw?oc=5",
+      "publishedAt": "Thu, 20 Feb 2025 08:00:00 GMT",
+      "source": "데일리환경",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -323,10 +315,10 @@
       "channel": "rss"
     },
     {
-      "title": "민생지원금 21일부터 신청…주소지에서만 쓸수있어 - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9razd4YUVfa2l3TjZBNEM2MXVSSlV1UG1ncWhpakVraEpNTkE3bXF5NmJyaExEM3I4cXljT2E5SVpEYmZKUFp1cXNRY2paWWtrZE5NNg?oc=5",
-      "publishedAt": "Sun, 06 Jul 2025 07:00:00 GMT",
-      "source": "매일경제",
+      "title": "모바일인덱스 인사이트 - 브런치",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aLXlrM19GbkZRSFQzVFMxbU1Palljd3R5eDdScm9ISGxwZGt2QTlYalRDajY3QjFMRzE3WmJXel9MSkoxeV9La1N0WTl5eTRUVVE?oc=5",
+      "publishedAt": "Tue, 23 Jun 2026 07:00:00 GMT",
+      "source": "브런치",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -339,17 +331,17 @@
       "channel": "rss"
     },
     {
-      "title": "KTP, 외국인 증가 맞춰 ‘숙박 택스리펀 서비스’ 본격 확대 - 베이비뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUN3puS3REbjdLT2dtNm5raE9uVDhJMlAxQzBlUll5bEpXQ0V1THlQYUMzT0hKclNFNnN6MTRGb1ZOZ08wLWtkb3g4dUdqSnJCaktTRWZzS3JaUXFfa0hzVlVHel9lTThoN0psQg?oc=5",
-      "publishedAt": "Wed, 03 Dec 2025 08:00:00 GMT",
-      "source": "베이비뉴스",
+      "title": "민생지원금 21일부터 신청…주소지에서만 쓸수있어 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9razd4YUVfa2l3TjZBNEM2MXVSSlV1UG1ncWhpakVraEpNTkE3bXF5NmJyaExEM3I4cXljT2E5SVpEYmZKUFp1cXNRY2paWWtrZE5NNg?oc=5",
+      "publishedAt": "Sun, 06 Jul 2025 07:00:00 GMT",
+      "source": "매일경제",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
     {
-      "title": "\"직장인은 매년 연말정산 받는데, 사장님은 왜 국세환급 안 받으세요?\" - 베이비뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuOXJmUkxPTzBDVGRFRjBVSFZSUjN6b25NTHFRaGE2djJ6SUFmMFJERTlTTG55ZkdaanlvREcxMzVwUzV3emFFeGxXLTVLcEpPUGNXekp0ZEdZa25XclZ1dU5rQTQwcnBMdVBudQ?oc=5",
-      "publishedAt": "Fri, 10 Jun 2022 07:00:00 GMT",
+      "title": "KTP, 외국인 증가 맞춰 ‘숙박 택스리펀 서비스’ 본격 확대 - 베이비뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUN3puS3REbjdLT2dtNm5raE9uVDhJMlAxQzBlUll5bEpXQ0V1THlQYUMzT0hKclNFNnN6MTRGb1ZOZ08wLWtkb3g4dUdqSnJCaktTRWZzS3JaUXFfa0hzVlVHel9lTThoN0psQg?oc=5",
+      "publishedAt": "Wed, 03 Dec 2025 08:00:00 GMT",
       "source": "베이비뉴스",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
@@ -359,6 +351,14 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nS3ktU3RHYjNnZWdNYjUxNWdELVp1NmF1SFZUME9VRi05ZmxqdUstdkFuWFZOQkNhZld3a1JuYW1fbDhFRkdtMVk5WGFvbFF3V1Q3dUNpRmPSAVNBVV95cUxQUXVoWnU0QW9sdTZVNnBfSU41MGpfWXlrOWNfSW1MZ25OdHpEWjRYMGx3cmRsQ05ZVWpmNXNma2xoQ0FvNEdCRTRjeHUtY1hrWHN4cw?oc=5",
       "publishedAt": "Mon, 27 May 2024 07:00:00 GMT",
       "source": "조세플러스",
+      "query": "정부 지원금 신청 환급 세금 2026",
+      "channel": "rss"
+    },
+    {
+      "title": "\"직장인은 매년 연말정산 받는데, 사장님은 왜 국세환급 안 받으세요?\" - 베이비뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuOXJmUkxPTzBDVGRFRjBVSFZSUjN6b25NTHFRaGE2djJ6SUFmMFJERTlTTG55ZkdaanlvREcxMzVwUzV3emFFeGxXLTVLcEpPUGNXekp0ZEdZa25XclZ1dU5rQTQwcnBMdVBudQ?oc=5",
+      "publishedAt": "Fri, 10 Jun 2022 07:00:00 GMT",
+      "source": "베이비뉴스",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -395,18 +395,18 @@
       "channel": "rss"
     },
     {
-      "title": "\"2026 운전면허 지원금 70만 원?\"... 전국 지자체 공고 직접 확인해 보니 결과 '딴판' - 오토트리뷴",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbER4Q2l1V0hXVUtGeG5tbG9lMUFncVRfUVk4VVR5NFYzNXZoSnJLU3V1VUlkWXVRUXdwZWZkM3dWcXJzMlVua0JlYXhvSl85dWhzYjJqS0ZrUUNPallvVFFvSzRJdFB5emtwNlZnbWE?oc=5",
-      "publishedAt": "Sat, 25 Jul 2026 07:00:00 GMT",
-      "source": "오토트리뷴",
-      "query": "정부 지원금 신청 환급 세금 2026",
-      "channel": "rss"
-    },
-    {
       "title": "숨은 환급금 찾기, 국세청과 앱 금액이 다른 진짜 이유는? - 블로그차트",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTlmT0N0VWNGSHVOUEdfWWxwTVhTWWlkVEtBRmxxY3EwQWg5RFhvTHVaTGF3dkdFSFVlS2lGNW1hbGd0UGlGY3FuM09qc1ZtOERKc0FKcmV6SkZaRzN3X2dPVFJIbE9RQ2hxSXdBOFFzUElPRlRIcm0zUWl3WTduYVE0QTg1MWxzaUU5a2xXZXhsZWlBckNNUFRQNWZWc0df?oc=5",
       "publishedAt": "Wed, 30 Sep 2026 07:00:00 GMT",
       "source": "블로그차트",
+      "query": "정부 지원금 신청 환급 세금 2026",
+      "channel": "rss"
+    },
+    {
+      "title": "\"2026 운전면허 지원금 70만 원?\"... 전국 지자체 공고 직접 확인해 보니 결과 '딴판' - 오토트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbER4Q2l1V0hXVUtGeG5tbG9lMUFncVRfUVk4VVR5NFYzNXZoSnJLU3V1VUlkWXVRUXdwZWZkM3dWcXJzMlVua0JlYXhvSl85dWhzYjJqS0ZrUUNPallvVFFvSzRJdFB5emtwNlZnbWE?oc=5",
+      "publishedAt": "Sat, 25 Jul 2026 07:00:00 GMT",
+      "source": "오토트리뷴",
       "query": "정부 지원금 신청 환급 세금 2026",
       "channel": "rss"
     },
@@ -667,18 +667,18 @@
       "channel": "rss"
     },
     {
-      "title": "2026 세제개편, 중소기업 지원 확대! - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mc0ltS2N2Y0I5b0ExSGZNUmNSTVRGUlk1REZLOHcySGVJb1U0Y2NqcndhRDkxbG5kaFdOWTI2UzBCS19KYlptbjNpcVpRVERsRWV0cDk1Q2pYZm55V0ppSVNlX1BoT2RxNzdxV1J3?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 02:04:35 GMT",
+      "title": "새출발기금 2027 [ 소상공인, 자영업자 채무조정 ] - 영상 | 멀티미디어 - 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVk1Q1RBS25TcjFOVThqSlFFdTV2eUZxaEV2ZnRscGl6ekQtc2xLLXp4anN2UHl0WmdvdmFjc3VmQjBmeGVBWWgyQlpDa3c2TjQwRi13QXByaWZLajFWTTdKSHNqOGdtcGR4Rl9NMnFIODNfRkZfUjR3d1k0NXQ3ckxVbE5adTNYcGc?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 05:51:30 GMT",
       "source": "정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
     {
-      "title": "새출발기금 2027 [ 소상공인, 자영업자 채무조정 ] - 영상 | 멀티미디어 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVk1Q1RBS25TcjFOVThqSlFFdTV2eUZxaEV2ZnRscGl6ekQtc2xLLXp4anN2UHl0WmdvdmFjc3VmQjBmeGVBWWgyQlpDa3c2TjQwRi13QXByaWZLajFWTTdKSHNqOGdtcGR4Rl9NMnFIODNfRkZfUjR3d1k0NXQ3ckxVbE5adTNYcGc?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 05:51:30 GMT",
-      "source": "정책브리핑",
+      "title": "2026 세제개편, 중소기업 지원 확대! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQM3JCSE5CcDNQZTluaHhROHpMWXVBamt3UkFnVXJYUUhCWVZvMXVtYldJbEZYaFJoTUpIXy1FeEdVTDFPU3k4Z2NNZFBZaHBKZzU4UGw0Ri1UTHhMYWNHVXRQSmZHM2pDcVEyZ01jLVBwejc5QVNLeGczUklrNVZGQlBOQlozNEVOQ0l3?oc=5",
+      "publishedAt": "Mon, 14 Dec 2026 02:05:03 GMT",
+      "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
@@ -694,30 +694,6 @@
       "title": "관세청, '2026년 수출기업 지원 우수사례 발표대회' 개최 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc2tZUFZIeGNOU1pVZkZITTkzbzhDeWo1YlNVVmhhTWthTC03ZWtPdWt6anQ1bU9RS2k2Nk53TVdmekQxRzEyNC1qREpWTEZqZ2RPODVsX3ZmNm53VmpjRGhMWDdPVGlaMWRrbWVYZ3ViblgydkkwRGd3VXVpR1hsU01yUEN3UEZ2OGpoaU0yYWNmdw?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 00:10:47 GMT",
-      "source": "대한민국 정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "2027년 첨단산업 특성화대학 재정지원 사업 공고 안내 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOa3BsLTh5SmZKMGdWN191NEhQeEZ2cHRuM2dJakN4ZHBhVFJtLVgxelNyLS1VX0N6c3FRRV9vaHMwMTNwR2pDdHVaSGJLdVdsTk43Tnd5NnJnOFQ2S0ozelJIaXVMUVM2aWhtbmVVY0tVU0NsdmF2alhUeV9WSEhseXpRMElna3dvdG5ua1pwYUlNZ3F1UDBDWDE5eXFuMl9QT1Y2Rm9QMFRJN25hX3RTXzVfUlQtTVZCb1ZpX0VzdmkyQ3NWdWhpSTl1UFh4VFMtRXdRa0pFYnZ3NWRiUGtwQ25rRnQ0TVp3bVUzbVJtUkxWbWc1M1JfRFFHaXJFNkgwVmF2cDkyYVktYnFCU1hPYQ?oc=5",
-      "publishedAt": "Wed, 09 Dec 2026 03:10:00 GMT",
-      "source": "정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "2026년 11월 고용동향 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmloLVJlY3o4T2pvSkVQUWZyTGxUWEcyVk1QOThEQm5QZ1RiSkp1a1BzeXAzSWdKQXhYV3IweFJWM3I5cUdDUXVHX3hVTkhVRy02YXJ4VjF3MkQyaTA4YXpNXzd0SmNIRmU2MlVPazJPLXNoNHBzM25VdnAzWjFfRWRsYmdtZFpFMnN0bkEwZnUxUQ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:00:00 GMT",
-      "source": "대한민국 정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "이탈리아 '조르자 멜로니' 총리 약식회담 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xZVRKTGdjZDhrTklHalVwR0JBMUxLX1ZKaVViNnB4Z0FPOXhpVWJUYkF3dFlvZXRVb0xqdi1FWHl2c1BVZUNteGMzaVdDcFM1UEY5OTVDN2JxQVBZVkFiVzIyOGVfT0RL?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:15:33 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -747,6 +723,14 @@
       "channel": "rss"
     },
     {
+      "title": "찾아가고, 함께 만들고, 지켜가는 「안전보건관리체계 구축 컨설팅 우수사례 발표대회」 시상식 개최 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFU5VlAydkJ4RGdoLUJxQkRPRER1TFM5X1k0NzFwUnN4T2hCcmRkcmRmREtNTGpzeEhiUmF1S3FHUFBlZ1ZLVmtQMFUxUk15MXBVQk14eDNVVjZhR3BuRHdLblRXeEY2dXVaYTk0TUtaYUN0aVBmWWFUQ2JoV0lGX0JjR1NybVEwdWlJ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 15:03:04 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
       "title": "18세 청년 첫 국민연금 보험료 전액 지원…사전신청 10만 명 돌파 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSjg5VGw0aUNhWjAxVzhpUW4yRUt6UGZpUFpPM1RxYVIzcGpId19KdExPOXZqajdzcGJuVTNoSzYzRzVEZ1I5MW1LR1ZEejNfYnFISkUxc1ZTaG83dk5LYUE1RWs5NldMb2JpLQ?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 05:24:52 GMT",
@@ -763,26 +747,10 @@
       "channel": "rss"
     },
     {
-      "title": "청년 생애 첫 국민연금 보험료 지원(18세) - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTh0Wk85X0xnblp0bVMyaTFwT0tCdTVkRU1BRnd1NXk3enlyejRpN0szQWVXdS1IcFZlSm9kX0ZwNFhWYjZmZHBKRktjNm9ZNjJQTG1RX0hQMDAzeUNrcTZydFpuYWN0b3VpYVFtVVdBbnN0bXRfRFV6cFJ1eVdCREpLbmpUNFFsb3JZ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:14:57 GMT",
-      "source": "대한민국 정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "행안부, '안심상속 원스톱서비스' 신청 기한 늘리고, 기준은 명확히 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WU2d1RXdodkUyMEdFY2o1NGdvVTNxVC1OaEVxZWFZNHFTcGNoXzI2RlV3MWRpSTdoVDZZSkl1M3I5RTM3clF3eExLVHo2Qk1BZ2tnSVBsU05NUVNlYXBXeHpTX3dFUkJFOFFWSW94WG8xZmZJ?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 00:00:00 GMT",
-      "source": "정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "북부지방산림청, 2026년 가을철 산불조심기간 막바지 총력 대응 - 정책브리핑",
+      "title": "북부지방산림청, 2026년 가을철 산불조심기간 막바지 총력 대응 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd3JhMTJxYUVkU2N0RERYZkt3LXBHSW9OekRNd3g4UENFbWV5QmtCUWloNEJsUjk4RVktYWwtU2dTdmpoOXN1ajVDXy1hRVJORTA0MjlFblhKYVZaQ19oTVVUbGtfMnhXMmFwSEpFRkZzd3NNMDBhb3Uwa05uZG84c2M5LXZYNXRleEFB?oc=5",
       "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
-      "source": "정책브리핑",
+      "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
@@ -795,14 +763,6 @@
       "channel": "rss"
     },
     {
-      "title": "「2026년 응급의료기관 평가」 결과 발표 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUanM3dTVUU0FmSEJCOHBFd0dPUWc4TXJ4SndvWDRINWpVRXhrX0MzeW5sUjV5RklpVmlmUlBKRkxOZ0ZwenRPQTF0RXMwMGluX05YTkNhMGRObkJ4Z3FkLXc3blZ1eVlDc1BqeEx2LTFOdWNh?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 01:11:10 GMT",
-      "source": "대한민국 정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
       "title": "천 년 뒤에도 내 편지를 읽을 수 있을까? 유네스코가 선택한 '한지'라면… - 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5eTlGM2t1VjZLRU5OcUdDRXdhZ2VlcDNxYXhnVWpCdnhrZFdxcEJaSkhkU3hsaTAyZVp5OGswcUQxX0NaU2RfRmdRa0VUVnpTUlQ1Nm1DY1ZFai1VWXNXSl9ibWNmRERoRGc?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 01:57:57 GMT",
@@ -811,25 +771,33 @@
       "channel": "rss"
     },
     {
-      "title": "2026년 12월 월간 재정동향 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IUUJKWHhCTU1MbFdHc2x3bWZLakg4ZW9FY2pBekRIaG5aS2JBSW5VcjR3bkJuYmEzdVF0Nlc0YXFDamM2aUdlM3pDekRjQVhRS3NSUGg0bEhWUTVwLVdMZXJubWs?oc=5",
-      "publishedAt": "Mon, 14 Dec 2026 05:01:33 GMT",
-      "source": "정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "트럼프 대통령 주최 G20 정상회의 만찬 참석 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92am85d1RUZzFxRjJkVUNsNlpETVJJSXl4T2FTaXV3amQ1UWlzUjlKdWI2X05pZE1mSmhGYWNRYmU3dUVEM1lQZXVGRENLNDBfVHQ2YnNEMW1XOV9wLXRrTFpLSW5zdU9DYWJSWGVXRWEwZXdnb1RHYw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:14:51 GMT",
+      "title": "햇빛소득마을 확산 앞장선 지방정부에 특별교부세 100억 원 지원 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DV3VUZkhReHJ2Unl6UkdTV1paTThaYjJxdkJHcUpUdHpYbWNvY3Nab3ozSTNpcm5EUkszVGJOSzZ4QndodjlWYTdSRjFyUlpPaHhZS2IyNzBSV1ZkMEl2cE5pcGVhVVEzM3lRZA?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 10:16:08 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
     {
-      "title": "2026년 수성구 지방일반임기제공무원(캐릭터 관리 및 지역특화상품 산업 육성) 임용시험 공고 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aTWNlZGJxSHVidV83c0JucTB1bTNOd0JKUGsyb21sMVV4Smg4RmVMNVNUaXVyQWJITHAwUHpmNko5M2Iwd0JBcVdYLWRPNUE5VHBKaHh5ZnlRTE82SWRrRXRQYW5hQ3ZqQlhrQzBn?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 22:02:31 GMT",
+      "title": "「2026년 응급의료기관 평가」 결과 발표 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBUanM3dTVUU0FmSEJCOHBFd0dPUWc4TXJ4SndvWDRINWpVRXhrX0MzeW5sUjV5RklpVmlmUlBKRkxOZ0ZwenRPQTF0RXMwMGluX05YTkNhMGRObkJ4Z3FkLXc3blZ1eVlDc1BqeEx2LTFOdWNh?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 01:11:10 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "전력망 건설이 지역주민의 소득으로··· 고창·장성에서 상생기반 전력망 추진 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRTVFMEl3NWR3VkhxZkFkMklRZW9hSXlCbU5yR3oxVFpXVEdnNGxrcmtZa2wtTEFTT2VFSThxUHIzZ19rN0VYTndlNTJhTk4xZzNRM0FLYmRCREw3eHNZV2g4R2tBcjYxeHMzQkJNY29mdzRyNEc0c3JGZ2NSNV9OLV9fenRrdy0ya2Rr?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU0dybkVzWnA2WGdSbnZMSU96N2RZT0JGR2dMYmJoSFZfa3dsRkVkMHg1R2hwaWY3UjVyYmxyVDhMWmdEaDQ4ajBDdmxFX28xVllqYWM1WkNYbmtic2F3eUoxR0hNZnppZDVadER4S0U5TXlrVkF6djEwWFptY2lTcllQcmc5V3M1RzVuMXZsb204QQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 03:10:00 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -843,9 +811,9 @@
       "channel": "rss"
     },
     {
-      "title": "삼국유사 최초 영문 주석 완역부터 뇌 기억 원리 규명까지, 2026년 교육부 학술연구지원사업 우수성과 50선 선정 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU0dybkVzWnA2WGdSbnZMSU96N2RZT0JGR2dMYmJoSFZfa3dsRkVkMHg1R2hwaWY3UjVyYmxyVDhMWmdEaDQ4ajBDdmxFX28xVllqYWM1WkNYbmtic2F3eUoxR0hNZnppZDVadER4S0U5TXlrVkF6djEwWFptY2lTcllQcmc5V3M1RzVuMXZsb204QQ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 03:10:00 GMT",
+      "title": "G20 정상회의 미국 의전장 영접 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBc2VyNldBRndIamh3Y0FZQ2Z3VWwxYndLUEZPemtJSHN0UUtDRDZFWTlPT0EwQjhuTW1OQ3hSYVQ0VnZ6aHR6SnA4MEs3MkR4V2VfVnRob2wzYS01bjRaZFdCaGNUNnYtZWc?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 08:37:40 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -875,9 +843,9 @@
       "channel": "rss"
     },
     {
-      "title": "2009년생이라면 주목! 첫 연금보험료 1개월분 지원 받으세요 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR1ZteWU3MkxZMUlQdGlNaVZEamxEdHNrbThvNEdCTXRPejlyUWhycVJYSlFxYnpHSXNSejRhTlJkN3VoRUx1U21iazZ6RUxiT01BTWlBZXhobk5CZjAtRENNMkEtX0FuakxnOU45N1VYcTJvMHowLVBnYTlkQ1lmZ3Z6eGpNQQ?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 03:33:45 GMT",
+      "title": "2026 글로벌 인프라 수주지원 협력 컨퍼런스 개최 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN0Jta1QyQURuQ29nUFRlZUVYbDZ6dlZFeG5sVW9VTTYxNWhKckFKcDhXbUxObEVqRDhJVTBSSEpwaHZ2d21TTm1jcTN5dTJjZkpkbDFELUtqNHY0cDA5a1ROdjdiYW1zbUxkUXFTaUtQTlhNbjBzM3kxNWlibTZ4WnZFRGRXMXNuSFhBZ2w1TTJtbWFaYmV4cURZQXVmaUxsU3gtcmNMR2pxZ09tVFNpVi03YVJKU25CVl9EWXdmQUNqbVNQNjhrVlVVcw?oc=5",
+      "publishedAt": "Wed, 09 Dec 2026 15:00:00 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -891,17 +859,17 @@
       "channel": "rss"
     },
     {
-      "title": "식약처, 비·무알코올 표시 제품 알코올 함량 및 표시·광고 점검결과 발표 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVE5peTU5SjRfZHVhQzB0VURfd0FkNWtNSU16VzVOQ1gyWmIzSTQ0ZkNFVG04c3ZxU243WU5tX0pEaWw4aGFNbWp6dVctLXVJVy02UGRDRmVOclNaRFAxSlRBeTM0cmlsZUpTNkpMU0kwOG5Q?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 23:01:58 GMT",
+      "title": "2009년생이라면 주목! 첫 연금보험료 1개월분 지원 받으세요 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOR1ZteWU3MkxZMUlQdGlNaVZEamxEdHNrbThvNEdCTXRPejlyUWhycVJYSlFxYnpHSXNSejRhTlJkN3VoRUx1U21iazZ6RUxiT01BTWlBZXhobk5CZjAtRENNMkEtX0FuakxnOU45N1VYcTJvMHowLVBnYTlkQ1lmZ3Z6eGpNQQ?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 03:33:45 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
     {
-      "title": "G20 정상회의 성과 관련 위성락 국가안보실장 브리핑 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MOHJfMnhnbzBtZUFzOW1GUTB6dDBxSmdQNUM0TzNPZ3VyNU9GQ3ktV2pfd0RNSGRLOHRPLWtZNjQ5cnJ3VV8zQURNYjYtUnBaeTRTZkdCbVJrSkZmOUhHNTAzWlVlb3NUS3dZZkFjUTU?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 07:49:16 GMT",
+      "title": "식약처, 비·무알코올 표시 제품 알코올 함량 및 표시·광고 점검결과 발표 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVE5peTU5SjRfZHVhQzB0VURfd0FkNWtNSU16VzVOQ1gyWmIzSTQ0ZkNFVG04c3ZxU243WU5tX0pEaWw4aGFNbWp6dVctLXVJVy02UGRDRmVOclNaRFAxSlRBeTM0cmlsZUpTNkpMU0kwOG5Q?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 23:01:58 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -915,34 +883,10 @@
       "channel": "rss"
     },
     {
-      "title": "초·중·고생 희망 1순위 직업은? 외 - K-공감",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWGtPS0VzSm1QOFI0QXZQZXlYa1UyaDhVd1BLZnBzdkZIV1cwYl9hdkd5MXlfZHF4UnRqTG9Nd1lJZ1NQSkxDZUU5LTFmbW5ZZ3dGa1NKZHk2SU5tSExUWUlaeTh3NTh5V0FFZjhFR2RGUWNOV3pESTRQZzlaSjF1ZUphckpEZ0pnUFowUHF5SHYtUWV1aXpBaFZFQjFjTkVUMmk5MWpEWTdyX0kyaGZEYXdEaUU3Q0tsRU53ZC1YNWxUYk9wV3NtNFVVWlI2V2Z1cEgxZ0lqVjBPQmFyb1p5cElCd3dOUUpjQWljNS1UYnpzeTA?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 15:08:31 GMT",
-      "source": "K-공감",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "전력망 건설이 지역주민의 소득으로··· 고창·장성에서 상생기반 전력망 추진 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Tb1JWSmdVOTllU1pnNTVRR2k3OTl1T0Rxb2pxa3NockE2SUVPMTYwTzZ1bE5UOEc2V0FtRmhlMWl5elFaS2F3TlZCYmRuSU0zd3VsTFpxaWxHU2FlLUJEaGdXV1VEWFpubnd3UmQ1RFVtTWJv?oc=5",
-      "publishedAt": "Fri, 11 Dec 2026 00:00:00 GMT",
-      "source": "대한민국 정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
       "title": "데이터와 클라우드로 여는 인공지능 혁신의 미래「2026 클라우드·데이터 진흥주간」 개막 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54LXAzZ0hxdlVQc1dxeFl1ZG0zeUFFd1d5bWNYRi01MmlpRTFfMGZjbHBGbjNSWlY2SFVISi1DQllRUFAwbFlkdGhVaVNYQ0tuRnFxR25ONlNOOXgzNk12X0V2REh5Sm14bGpHaVE3dTQxTXFk?oc=5",
       "publishedAt": "Mon, 14 Dec 2026 07:00:00 GMT",
       "source": "대한민국 정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "중소기업이라면 알아두어야 할 지방세 감면 혜택! - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKbmhHUWstdVg3OEdhWHA4STVGbDQxRmgzZnBrWXYxQ1dqeUhhaGZZVTR6bllVUGJacFdnRTdxdWpFRHUwUkFRbE5KV3JJYUtsTzVCMXVQSlNsWkhodkE4YmdmdUc3MXA5QjNVNWhB?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:07:08 GMT",
-      "source": "정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
@@ -963,6 +907,38 @@
       "channel": "rss"
     },
     {
+      "title": "2026 기후위기대응 정의로운 전환 포럼 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXhXblpwTEhWeWUzUjV4QXltYWJ2dktpZXFDcHd1V2NXSFF1aDJFY3FMNThyamZ1N3lYVFJjNFo5aGFFV2duTjZnVnItVkotTjJSM2pVXy1NWHZPYjBtbm90VHZ0Vm5aTmQyX015MVAwcEg5dTROT0pkVmhSYkVveU5nbERyT1hJbUFZ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 11:56:41 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "중소기업이라면 알아두어야 할 지방세 감면 혜택! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKbmhHUWstdVg3OEdhWHA4STVGbDQxRmgzZnBrWXYxQ1dqeUhhaGZZVTR6bllVUGJacFdnRTdxdWpFRHUwUkFRbE5KV3JJYUtsTzVCMXVQSlNsWkhodkE4YmdmdUc3MXA5QjNVNWhB?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 06:48:40 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "인감증명서 발급·인감변경 본인 통보 확대…국민 재산권 지킨다 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56YVVqd2h0ZFl1dzJ3eWR4QTJKOEJQLXRuQTdGbFhpRHE1LUEwTWFSMThiak9yYkc1X0NDbkxCdDlzM09mbGhzQU9OYjZuWXpJV2VOOEVqVjEwNjdkN0toV0NMM0stSENsRmJHVw?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 07:33:37 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "주택공급 통합지원센터 개소·민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdDg5S2NGN0hZRnZSNjZPOXVJRWpadXhycTB0MlBKM2Z0RjVKam1OdzMwWlZKNGxDWUJmZ01lQ2Zzb3pKanEtM1Z4clkwRmN0OUNaeE1JaFZhTGMyb3lMb1BMaURWVFdKTVJ1ekRvMWNMZ0ltTF9VOFJvcVdsNFhxMXBWSFprVEdZcE9B?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 05:00:00 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
       "title": "전화·문자·메신저·TV로 AI 쓴다…'모두의 AI' 15일 첫 선 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyRUpJaEFwQ3V1a0pFWmxQU0MyMzNPRVc5bTQ0djZsVUhPTVFWSmZySlZhLVdqMFV4bGJuVU5aa3plcVJBQV9FOFhoYWZhdkVpb2ktUmRSRDNpeWhGM3NmZE05anVES3RtdmFBMQ?oc=5",
       "publishedAt": "Mon, 14 Dec 2026 09:16:53 GMT",
@@ -971,26 +947,10 @@
       "channel": "rss"
     },
     {
-      "title": "2026 기후위기대응 정의로운 전환 포럼 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXhXblpwTEhWeWUzUjV4QXltYWJ2dktpZXFDcHd1V2NXSFF1aDJFY3FMNThyamZ1N3lYVFJjNFo5aGFFV2duTjZnVnItVkotTjJSM2pVXy1NWHZPYjBtbm90VHZ0Vm5aTmQyX015MVAwcEg5dTROT0pkVmhSYkVveU5nbERyT1hJbUFZ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 11:56:41 GMT",
+      "title": "\"사회연대경제 우수성과 전국으로 확산\" 2026년 사회연대경제 활성화 성과공유회 개최 - 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrTTdIRkNDaU9BN09JY0FVQW82S3pUT3pERmxiVTBubDRQRjRRdFNkdEEyakNEcTBFWklsX0lhOUdsTkNnMHFrbDFWakttSVNrM3h2ZEw2c3V2djBHN2RNRmg2ODBTQVF3S1ZRanlRc0FYVWJP?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 01:00:00 GMT",
       "source": "정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "\"복잡한 민원은 한 번에, 국민 편의는 더 크게\" 행안부, 원스톱 행정서비스 우수 지방정부 선정 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOV0FtUEoxdEljbDE1cHA3Yi1pMFQ0TlMxd2Z3cWc1ckU2bnF0dWp2ZWhIenYyaXlZZHdJR193dXEtXzdJZk9hcmRiWS05LUhsMS00MmlNVHB4OHZsS0kySi11UDFwMHVPbVVzci1HcngycVRyU0QxWHkwaGEzbUNBMnJoeUl3cnBFMEljLTNLZEZPTjNlUjRBYk96dTctSGxmckpLcm1ZVlNSSVRVN21pVjdIQlJZTEhtT3RpSEw5OW1CekFHeXUwaFF3NVV5b3BYS2Jjd3RWeGVEUUY4NEZkX2RWNDdNckNwSW9lanlZUQ?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 01:00:00 GMT",
-      "source": "대한민국 정책브리핑",
-      "query": "site:korea.kr 지원 신청 발표 2026 12월",
-      "channel": "rss"
-    },
-    {
-      "title": "주택공급 통합지원센터 개소·민간정비현장 밀착지원으로 사업 전 주기 맞춤 지원 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jSGtueE1iZUtQUWV2X0NkT0Y4Rjc5NGZMRkNpcmVRQzJadUtvU0tjbDNGcEllWW1NdnlTTkhTT1FBZVdWaHNQd2FaOS05eFRnYkMtWkFZVFBjR0VHOFpEekU1RXpSWmRQYXpCSlg4UzFfaFZ5?oc=5",
-      "publishedAt": "Thu, 10 Dec 2026 13:42:06 GMT",
-      "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
@@ -998,6 +958,46 @@
       "title": "주한아세안대사단 초청 한반도 정세 간담회 개최 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3pVUEdZNlZoUW1DMWg0Y0dHNFlqRXBmcFRsMEZQcFVXQ1AwZzJoN0hUcGFWLUtqcTYtMWVWSkRSanNXQ0g2RENQZENOcUp6Y0RDRTBTTlk2UWw0U3hwSDNXeExMWi1iejlCZEZvczRzRnBaUnR5MnVENUp6Y0dhOVpELXQwWmhCMUs3UkxSVGJDZw?oc=5",
       "publishedAt": "Tue, 15 Dec 2026 21:51:07 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "비만약 불법판매 게시물 92건 적발… 수사 의뢰 등 추적·단속 강화 외 - K-공감",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZU5Ed3YyRzRyV1pBckswbDJDM2xfajhwYVdKaTVZdVNkc3JiaC14U0pNdTRCaUhJeXdkZE0yX0lkeERXM3Zlb2szUmtubXAwUmZMdERjTmFRNGx1WXk5ekpWQjctUzQ5SVJ3aXZ0anRPeHdMMkIySkhkcHFxc3F5TTVwVDVtRkxseHVadVVHTkd3LTBXNXBWQXBmSUJVUHZsVzRYUXlUc3RTM3RnZ2RQekp2dkpzN080MHNpakhzLVAyQ2wwRWxoV1BnM0FXdFlKWEJkaTdIRzhJa3dpOTljOUlCTzd6cHc?oc=5",
+      "publishedAt": "Thu, 10 Dec 2026 14:04:50 GMT",
+      "source": "K-공감",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "중장년의 두 번째 내일을 연상담 현장의 기록 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QckIyQ1J6UnhtdGR0YVlUdG1fcVlaRVd0M2p5ZXBjdmhfNlFEVW9NaEU4YU50ZVMzV3Vla3VMTmQzMGs3VUZNc0ZKbEMtWFB1b2luY0FIdG9INzY1dGYzZVpvQlNiTzBJOVNIMU5zUkdqNnZL?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 00:05:47 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "사망자 재산조회 신청 기한 1년→2년…4촌 이내 방계혈족도 가능 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tZ29LTUNrU3V2N2Y3Tl83YmpjNnZMYk1LNkhlempjZDVRQUlzSVhSWUJ2dl9Mb2tvTWtNbUtDRmplWGFQTXZqXzlLLXM3b1lnMGVPcm16Qlg1dkhhWVhNWGpxU3JWNmZ4c0Zldg?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 05:15:10 GMT",
+      "source": "대한민국 정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "\"적극행정을 위한 공직자의 성과, 수상으로\"… '적극행정국민신청' 우수 유공 시상 - 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOXRUQ0h6M3c3eWh5ckhYR0FIOGNxVWlSN2xSYTF4d2dwRmtNVXJ1bFVaOE9UbjNka2J0emhFelk1NjRiaW5HenliUVJpcmxkVW0zNUlTSWg2WmdKLW1DTkdFMldNajFfRDVBOGRvSEg3MXV2NC10Q2JQQ3dnY2tqbkJtT1pVZWt3eEdB?oc=5",
+      "publishedAt": "Fri, 11 Dec 2026 02:30:19 GMT",
+      "source": "정책브리핑",
+      "query": "site:korea.kr 지원 신청 발표 2026 12월",
+      "channel": "rss"
+    },
+    {
+      "title": "농축산물 할인지원 등 다양한 사업을 활용해 농업 경쟁력 강화에 최선을 다하겠습니다. - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2hjOFRwQlRoLVhNakIwT2d5XzJFb3lMSkE5TnZwell4VnBWd3o5dDd1TE9HWjN2ZTEyRUtNcGFmUDhiU0pUQW1rSXBzVUlCM0pZUTR5UnlOc1MzY0Z4VlRzdWVHZG1fQlJGbFByRUpEaHJDZHFRcEtMbGhUa0JjSklLLXk2VWdHR2Vr?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 03:05:42 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1021,9 +1021,9 @@
       "channel": "naver"
     },
     {
-      "title": "G20 정상회의 성과 관련 위성락 국가안보실장 브리핑 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MOHJfMnhnbzBtZUFzOW1GUTB6dDBxSmdQNUM0TzNPZ3VyNU9GQ3ktV2pfd0RNSGRLOHRPLWtZNjQ5cnJ3VV8zQURNYjYtUnBaeTRTZkdCbVJrSkZmOUhHNTAzWlVlb3NUS3dZZkFjUTU?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 07:49:16 GMT",
+      "title": "햇빛소득마을 확산 앞장선 지방정부에 특별교부세 100억 원 지원 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DV3VUZkhReHJ2Unl6UkdTV1paTThaYjJxdkJHcUpUdHpYbWNvY3Nab3ozSTNpcm5EUkszVGJOSzZ4QndodjlWYTdSRjFyUlpPaHhZS2IyNzBSV1ZkMEl2cE5pcGVhVVEzM3lRZA?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 10:16:08 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1045,10 +1045,10 @@
       "channel": "naver"
     },
     {
-      "title": "새출발기금 2027 [ 소상공인, 자영업자 채무조정 ] - 영상 | 멀티미디어 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVk1Q1RBS25TcjFOVThqSlFFdTV2eUZxaEV2ZnRscGl6ekQtc2xLLXp4anN2UHl0WmdvdmFjc3VmQjBmeGVBWWgyQlpDa3c2TjQwRi13QXByaWZLajFWTTdKSHNqOGdtcGR4Rl9NMnFIODNfRkZfUjR3d1k0NXQ3ckxVbE5adTNYcGc?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 05:51:30 GMT",
-      "source": "정책브리핑",
+      "title": "인감증명서 발급·인감변경 본인 통보 확대…국민 재산권 지킨다 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56YVVqd2h0ZFl1dzJ3eWR4QTJKOEJQLXRuQTdGbFhpRHE1LUEwTWFSMThiak9yYkc1X0NDbkxCdDlzM09mbGhzQU9OYjZuWXpJV2VOOEVqVjEwNjdkN0toV0NMM0stSENsRmJHVw?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 07:33:37 GMT",
+      "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
@@ -1069,9 +1069,9 @@
       "channel": "naver"
     },
     {
-      "title": "석탄발전 폐지 및 지원 로드맵 발표… 탄소중립과 정의로운 전환의 첫 이정표 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdlRTNEpQdTU5Q2ptTGlhSUZfOXNCS0kwVHJuRWNVRVhsRG9yeUN4cDF6T2ZpVnQ5MWY2U2JpTjhxcTRyN3ZQMTFUZ3Q4YVgtZ3hNclRtQlViY0U5Y3ItTk9jMTdDc1NDc3hQeDN2M3J2NVV1NUlGSk41Z0tUSjkyb0xFbjJLaGJOSEZRSmZ4WkZMWG43RExKS1d5LXpUcnd4WjA1UG1acUNvVU1KeHEwT2s2ZWdVaS15T3F4ZUk5RWZmUWJzUEUxVHdmaktwdEg4VUYybzNTWU84ajctakxScjdqazg0NTJDcHh5ZW1fbw?oc=5",
-      "publishedAt": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "title": "새출발기금 2027 [ 소상공인, 자영업자 채무조정 ] - 영상 | 멀티미디어 - 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQVk1Q1RBS25TcjFOVThqSlFFdTV2eUZxaEV2ZnRscGl6ekQtc2xLLXp4anN2UHl0WmdvdmFjc3VmQjBmeGVBWWgyQlpDa3c2TjQwRi13QXByaWZLajFWTTdKSHNqOGdtcGR4Rl9NMnFIODNfRkZfUjR3d1k0NXQ3ckxVbE5adTNYcGc?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 05:51:30 GMT",
       "source": "정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1093,10 +1093,10 @@
       "channel": "naver"
     },
     {
-      "title": "이탈리아 '조르자 멜로니' 총리 약식회담 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xZVRKTGdjZDhrTklHalVwR0JBMUxLX1ZKaVViNnB4Z0FPOXhpVWJUYkF3dFlvZXRVb0xqdi1FWHl2c1BVZUNteGMzaVdDcFM1UEY5OTVDN2JxQVBZVkFiVzIyOGVfT0RL?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:15:33 GMT",
-      "source": "대한민국 정책브리핑",
+      "title": "석탄발전 폐지 및 지원 로드맵 발표… 탄소중립과 정의로운 전환의 첫 이정표 - 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdlRTNEpQdTU5Q2ptTGlhSUZfOXNCS0kwVHJuRWNVRVhsRG9yeUN4cDF6T2ZpVnQ5MWY2U2JpTjhxcTRyN3ZQMTFUZ3Q4YVgtZ3hNclRtQlViY0U5Y3ItTk9jMTdDc1NDc3hQeDN2M3J2NVV1NUlGSk41Z0tUSjkyb0xFbjJLaGJOSEZRSmZ4WkZMWG43RExKS1d5LXpUcnd4WjA1UG1acUNvVU1KeHEwT2s2ZWdVaS15T3F4ZUk5RWZmUWJzUEUxVHdmaktwdEg4VUYybzNTWU84ajctakxScjdqazg0NTJDcHh5ZW1fbw?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "source": "정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
@@ -1117,9 +1117,9 @@
       "channel": "naver"
     },
     {
-      "title": "청년 생애 첫 국민연금 보험료 지원(18세) - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTh0Wk85X0xnblp0bVMyaTFwT0tCdTVkRU1BRnd1NXk3enlyejRpN0szQWVXdS1IcFZlSm9kX0ZwNFhWYjZmZHBKRktjNm9ZNjJQTG1RX0hQMDAzeUNrcTZydFpuYWN0b3VpYVFtVVdBbnN0bXRfRFV6cFJ1eVdCREpLbmpUNFFsb3JZ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:14:57 GMT",
+      "title": "농축산물 할인지원 등 다양한 사업을 활용해 농업 경쟁력 강화에 최선을 다하겠습니다. - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQX2hjOFRwQlRoLVhNakIwT2d5XzJFb3lMSkE5TnZwell4VnBWd3o5dDd1TE9HWjN2ZTEyRUtNcGFmUDhiU0pUQW1rSXBzVUlCM0pZUTR5UnlOc1MzY0Z4VlRzdWVHZG1fQlJGbFByRUpEaHJDZHFRcEtMbGhUa0JjSklLLXk2VWdHR2Vr?oc=5",
+      "publishedAt": "Wed, 16 Dec 2026 03:05:42 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1141,9 +1141,9 @@
       "channel": "naver"
     },
     {
-      "title": "트럼프 대통령 주최 G20 정상회의 만찬 참석 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92am85d1RUZzFxRjJkVUNsNlpETVJJSXl4T2FTaXV3amQ1UWlzUjlKdWI2X05pZE1mSmhGYWNRYmU3dUVEM1lQZXVGRENLNDBfVHQ2YnNEMW1XOV9wLXRrTFpLSW5zdU9DYWJSWGVXRWEwZXdnb1RHYw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:14:51 GMT",
+      "title": "[보도참고] 식약처, K-푸드 수출 지원을 위한 '미국 식품첨가물 신청 가이드' 배포 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdTZjTzdWVzJQR1BpVnRVY1JKcV8xaXN5UzlhWWp3bEVMX0tPT1BndGVaU3lRbnBaemdpMjd2TWk3aTVtd2I1MlBkNlFGMFdSTWc0b2RaMGlOOUVrX0tGZnRwQ1FpWXphSEZ4QmVqcXBROUlVU2hvY2RyNS0xa3hHNmcwUU94bXRpcUhZTkJOR04zMFpKMDB2ZjVYanRBVVhsQ1BkMDh2aUVBdHFmZzhmMGstY0s0eDc5V1EwcS1obkxoV1RqLV9SWHVBLWgzNEFpNHNEbnpUV1FJdEMtd3p1ZnZULXNfQk9sY2pBanM5NA?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 23:02:48 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1165,9 +1165,9 @@
       "channel": "naver"
     },
     {
-      "title": "[보도참고] 식약처, K-푸드 수출 지원을 위한 '미국 식품첨가물 신청 가이드' 배포 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdTZjTzdWVzJQR1BpVnRVY1JKcV8xaXN5UzlhWWp3bEVMX0tPT1BndGVaU3lRbnBaemdpMjd2TWk3aTVtd2I1MlBkNlFGMFdSTWc0b2RaMGlOOUVrX0tGZnRwQ1FpWXphSEZ4QmVqcXBROUlVU2hvY2RyNS0xa3hHNmcwUU94bXRpcUhZTkJOR04zMFpKMDB2ZjVYanRBVVhsQ1BkMDh2aUVBdHFmZzhmMGstY0s0eDc5V1EwcS1obkxoV1RqLV9SWHVBLWgzNEFpNHNEbnpUV1FJdEMtd3p1ZnZULXNfQk9sY2pBanM5NA?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:02:48 GMT",
+      "title": "주한아세안대사단 초청 한반도 정세 간담회 개최 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3pVUEdZNlZoUW1DMWg0Y0dHNFlqRXBmcFRsMEZQcFVXQ1AwZzJoN0hUcGFWLUtqcTYtMWVWSkRSanNXQ0g2RENQZENOcUp6Y0RDRTBTTlk2UWw0U3hwSDNXeExMWi1iejlCZEZvczRzRnBaUnR5MnVENUp6Y0dhOVpELXQwWmhCMUs3UkxSVGJDZw?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 21:51:07 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1189,9 +1189,9 @@
       "channel": "naver"
     },
     {
-      "title": "2026년 11월 고용동향 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMmloLVJlY3o4T2pvSkVQUWZyTGxUWEcyVk1QOThEQm5QZ1RiSkp1a1BzeXAzSWdKQXhYV3IweFJWM3I5cUdDUXVHX3hVTkhVRy02YXJ4VjF3MkQyaTA4YXpNXzd0SmNIRmU2MlVPazJPLXNoNHBzM25VdnAzWjFfRWRsYmdtZFpFMnN0bkEwZnUxUQ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 23:00:00 GMT",
+      "title": "찾아가고, 함께 만들고, 지켜가는 「안전보건관리체계 구축 컨설팅 우수사례 발표대회」 시상식 개최 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFU5VlAydkJ4RGdoLUJxQkRPRER1TFM5X1k0NzFwUnN4T2hCcmRkcmRmREtNTGpzeEhiUmF1S3FHUFBlZ1ZLVmtQMFUxUk15MXBVQk14eDNVVjZhR3BuRHdLblRXeEY2dXVaYTk0TUtaYUN0aVBmWWFUQ2JoV0lGX0JjR1NybVEwdWlJ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 15:03:04 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1213,9 +1213,9 @@
       "channel": "naver"
     },
     {
-      "title": "2026년 수성구 지방일반임기제공무원(캐릭터 관리 및 지역특화상품 산업 육성) 임용시험 공고 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aTWNlZGJxSHVidV83c0JucTB1bTNOd0JKUGsyb21sMVV4Smg4RmVMNVNUaXVyQWJITHAwUHpmNko5M2Iwd0JBcVdYLWRPNUE5VHBKaHh5ZnlRTE82SWRrRXRQYW5hQ3ZqQlhrQzBn?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 22:02:31 GMT",
+      "title": "실패를 넘어 새로운 가능성으로, '2026 재도전의 날' 개최 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWnpQUW5Ka0NFOEhPZGNIRHdodzgxNHJHWTNYRlBVb0tVWWR4S3RFRGcwd1MzLW9NaW40aW90N08zZF9SWU1OSkdwbmNYcXl4OXg2aEQtRFZTcFdBVzFYdklyc2tpTzhiZk1YZ08wck5xN045ZXdKMnNvMldram1yUmNVZmg4dzRLdHNJ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 13:03:43 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1237,9 +1237,9 @@
       "channel": "naver"
     },
     {
-      "title": "주한아세안대사단 초청 한반도 정세 간담회 개최 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPd3pVUEdZNlZoUW1DMWg0Y0dHNFlqRXBmcFRsMEZQcFVXQ1AwZzJoN0hUcGFWLUtqcTYtMWVWSkRSanNXQ0g2RENQZENOcUp6Y0RDRTBTTlk2UWw0U3hwSDNXeExMWi1iejlCZEZvczRzRnBaUnR5MnVENUp6Y0dhOVpELXQwWmhCMUs3UkxSVGJDZw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 21:51:07 GMT",
+      "title": "2026 기후위기대응 정의로운 전환 포럼 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXhXblpwTEhWeWUzUjV4QXltYWJ2dktpZXFDcHd1V2NXSFF1aDJFY3FMNThyamZ1N3lYVFJjNFo5aGFFV2duTjZnVnItVkotTjJSM2pVXy1NWHZPYjBtbm90VHZ0Vm5aTmQyX015MVAwcEg5dTROT0pkVmhSYkVveU5nbERyT1hJbUFZ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 11:56:41 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1261,9 +1261,9 @@
       "channel": "naver"
     },
     {
-      "title": "실패를 넘어 새로운 가능성으로, '2026 재도전의 날' 개최 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWnpQUW5Ka0NFOEhPZGNIRHdodzgxNHJHWTNYRlBVb0tVWWR4S3RFRGcwd1MzLW9NaW40aW90N08zZF9SWU1OSkdwbmNYcXl4OXg2aEQtRFZTcFdBVzFYdklyc2tpTzhiZk1YZ08wck5xN045ZXdKMnNvMldram1yUmNVZmg4dzRLdHNJ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 13:03:43 GMT",
+      "title": "G20 정상회의 미국 의전장 영접 - 사진 | 멀티미디어 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBc2VyNldBRndIamh3Y0FZQ2Z3VWwxYndLUEZPemtJSHN0UUtDRDZFWTlPT0EwQjhuTW1OQ3hSYVQ0VnZ6aHR6SnA4MEs3MkR4V2VfVnRob2wzYS01bjRaZFdCaGNUNnYtZWc?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 08:37:40 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1285,9 +1285,9 @@
       "channel": "naver"
     },
     {
-      "title": "2026 기후위기대응 정의로운 전환 포럼 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdXhXblpwTEhWeWUzUjV4QXltYWJ2dktpZXFDcHd1V2NXSFF1aDJFY3FMNThyamZ1N3lYVFJjNFo5aGFFV2duTjZnVnItVkotTjJSM2pVXy1NWHZPYjBtbm90VHZ0Vm5aTmQyX015MVAwcEg5dTROT0pkVmhSYkVveU5nbERyT1hJbUFZ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 11:56:41 GMT",
+      "title": "청년 생애 첫 연금보험료 지원 안내 - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoUnNtc3lVdjdTczVMcS1FLWdpRjVsNmZkdkNNRktGTUNxNC1KWXhfOUFReHNZZmdBUGdDZ292c0JZaVVxT3pUNFdodDA2YXktZHVWc19vNXFnRnFQUU9XLUJkYWdmd2NBcmFGVzBB?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 07:00:41 GMT",
       "source": "정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1309,10 +1309,10 @@
       "channel": "naver"
     },
     {
-      "title": "중소기업이라면 알아두어야 할 지방세 감면 혜택! - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
+      "title": "중소기업이라면 알아두어야 할 지방세 감면 혜택! - 전체 | 카드/한컷 | 멀티미디어 - 대한민국 정책브리핑",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKbmhHUWstdVg3OEdhWHA4STVGbDQxRmgzZnBrWXYxQ1dqeUhhaGZZVTR6bllVUGJacFdnRTdxdWpFRHUwUkFRbE5KV3JJYUtsTzVCMXVQSlNsWkhodkE4YmdmdUc3MXA5QjNVNWhB?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 10:07:08 GMT",
-      "source": "정책브리핑",
+      "publishedAt": "Tue, 15 Dec 2026 06:48:40 GMT",
+      "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
@@ -1333,10 +1333,10 @@
       "channel": "naver"
     },
     {
-      "title": "청년 생애 첫 연금보험료 지원 안내 - 전체 | 카드/한컷 | 멀티미디어 - 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBoUnNtc3lVdjdTczVMcS1FLWdpRjVsNmZkdkNNRktGTUNxNC1KWXhfOUFReHNZZmdBUGdDZ292c0JZaVVxT3pUNFdodDA2YXktZHVWc19vNXFnRnFQUU9XLUJkYWdmd2NBcmFGVzBB?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 07:00:41 GMT",
-      "source": "정책브리핑",
+      "title": "18세 청년 첫 국민연금 보험료 전액 지원…사전신청 10만 명 돌파 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSjg5VGw0aUNhWjAxVzhpUW4yRUt6UGZpUFpPM1RxYVIzcGpId19KdExPOXZqajdzcGJuVTNoSzYzRzVEZ1I5MW1LR1ZEejNfYnFISkUxc1ZTaG83dk5LYUE1RWs5NldMb2JpLQ?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 05:24:52 GMT",
+      "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     },
@@ -1357,9 +1357,9 @@
       "channel": "naver"
     },
     {
-      "title": "18세 청년 첫 국민연금 보험료 전액 지원…사전신청 10만 명 돌파 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPSjg5VGw0aUNhWjAxVzhpUW4yRUt6UGZpUFpPM1RxYVIzcGpId19KdExPOXZqajdzcGJuVTNoSzYzRzVEZ1I5MW1LR1ZEejNfYnFISkUxc1ZTaG83dk5LYUE1RWs5NldMb2JpLQ?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 05:24:52 GMT",
+      "title": "사망자 재산조회 신청 기한 1년→2년…4촌 이내 방계혈족도 가능 - 대한민국 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8tZ29LTUNrU3V2N2Y3Tl83YmpjNnZMYk1LNkhlempjZDVRQUlzSVhSWUJ2dl9Mb2tvTWtNbUtDRmplWGFQTXZqXzlLLXM3b1lnMGVPcm16Qlg1dkhhWVhNWGpxU3JWNmZ4c0Zldg?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 05:15:10 GMT",
       "source": "대한민국 정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
@@ -1477,73 +1477,73 @@
       "channel": "naver"
     },
     {
-      "title": "관세청, '2026년 수출기업 지원 우수사례 발표대회' 개최 - 대한민국 정책브리핑",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc2tZUFZIeGNOU1pVZkZITTkzbzhDeWo1YlNVVmhhTWthTC03ZWtPdWt6anQ1bU9RS2k2Nk53TVdmekQxRzEyNC1qREpWTEZqZ2RPODVsX3ZmNm53VmpjRGhMWDdPVGlaMWRrbWVYZ3ViblgydkkwRGd3VXVpR1hsU01yUEN3UEZ2OGpoaU0yYWNmdw?oc=5",
-      "publishedAt": "Tue, 15 Dec 2026 00:10:47 GMT",
-      "source": "대한민국 정책브리핑",
+      "title": "\"사회연대경제 우수성과 전국으로 확산\" 2026년 사회연대경제 활성화 성과공유회 개최 - 정책브리핑",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrTTdIRkNDaU9BN09JY0FVQW82S3pUT3pERmxiVTBubDRQRjRRdFNkdEEyakNEcTBFWklsX0lhOUdsTkNnMHFrbDFWakttSVNrM3h2ZEw2c3V2djBHN2RNRmg2ODBTQVF3S1ZRanlRc0FYVWJP?oc=5",
+      "publishedAt": "Tue, 15 Dec 2026 01:00:00 GMT",
+      "source": "정책브리핑",
       "query": "site:korea.kr 지원 신청 발표 2026 12월",
       "channel": "rss"
     }
   ],
   "topics": [
     {
-      "longevityScore": 85,
-      "competitionAngle": "자동차세 연납의 신청 시기, 자동납부와의 차이, 차량 양도·말소 시 처리까지 설명",
-      "monetizationScore": 80,
+      "longevityScore": 86,
+      "competitionAngle": "18세·2009년생과 부모 대리신청, 사전신청 절차를 한 번에 설명",
+      "monetizationScore": 78,
       "action": "new",
-      "monetizationSignal": "지방세 납부·자동차 보유자 금융 검색 수요",
-      "siteFitScore": 95,
+      "monetizationSignal": "연금·청년정책·금융 서비스 광고와 높은 적합성",
+      "siteFitScore": 96,
       "subKeywords": [
-        "자동차세 연납 신청",
-        "자동차세 선납",
-        "자동차세 연납 할인",
-        "위택스 자동차세"
+        "2009년생 국민연금",
+        "청년 생애 첫 연금보험료",
+        "부모 대리신청",
+        "국민연금 사전신청"
       ],
       "riskLevel": "low",
       "existingPost": "",
-      "demandScore": 86,
-      "riskNote": "연도별 공제율과 신청 가능 기간은 위택스 공지로 재확인 필요",
-      "topicType": "seasonal",
-      "freshnessScore": 88,
-      "category": "tax-finance",
-      "sourceTrustScore": 96,
-      "demandSignal": "매년 연초 반복되는 지방세 납부 행정 수요",
-      "readerValue": "위택스 신청 경로와 연납 후 차량 이전·폐차 시 환급 처리 흐름 제공",
-      "title": "자동차세 연납 신청 방법과 위택스 납부, 환급 처리까지",
-      "keyword": "자동차세 연납 신청",
+      "demandScore": 88,
+      "riskNote": "지원금액은 신청 시점의 기준소득월액 하한액에 따라 변동될 수 있음",
+      "topicType": "breaking",
+      "freshnessScore": 98,
+      "category": "subsidy",
+      "sourceTrustScore": 99,
+      "demandSignal": "2027년 1월 1일 시행 예정 제도에 대한 공단 공식 신청 서비스 공개",
+      "readerValue": "대상 연령, 신청 가능 기간, 본인·부모 신청 차이, 가입 이력별 지원 방식을 비교할 수 있음",
+      "title": "18세 청년 첫 국민연금 보험료 지원 신청방법과 2009년생 대상 확인",
+      "keyword": "청년 생애 첫 국민연금 보험료 지원",
       "sources": [
         {
           "sourceType": "official",
-          "title": "위택스 자동차세 연납 신청 매뉴얼",
-          "url": "https://cdn.wetax.go.kr/static/guide/03%20%EC%8B%A0%EC%B2%AD/02_%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A7%A4%EB%89%B4%EC%96%BC_%EC%8B%A0%EC%B2%AD_%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8%20%EC%97%B0%EC%84%B8%EC%95%A1%EB%82%A9%EB%B6%80%20%EC%8B%A0%EC%B2%AD.pdf",
+          "title": "청년 생애 첫 연금보험료 지원",
+          "url": "https://www.nps.or.kr/elctcvlcpt/comm/getOHAC0000M5.do?menuId=MN26000010",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://cdn.wetax.go.kr/static/guide/03%20%EC%8B%A0%EC%B2%AD/02_%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A7%A4%EB%89%B4%EC%96%BC_%EC%8B%A0%EC%B2%AD_%EC%9E%90%EB%8F%99%EC%B0%A8%EC%84%B8%20%EC%97%B0%EC%84%B8%EC%95%A1%EB%82%A9%EB%B6%80%20%EC%8B%A0%EC%B2%AD.pdf",
+          "finalUrl": "https://www.nps.or.kr/elctcvlcpt/comm/getOHAC0000M5.do?menuId=MN26000010",
           "validationNote": ""
         },
         {
           "sourceType": "official",
-          "title": "위택스",
-          "url": "https://www.wetax.go.kr/",
+          "title": "국민연금법 일부개정법률 공포 및 시행 안내",
+          "url": "https://www.nps.or.kr/pnsinfo/databbs/getOHAF0275M1Detail.do?hmpgBbsCd=BS20240144&menuId=MN24001492&pstId=ZZ202600000000000619",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://www.wetax.go.kr/",
+          "finalUrl": "https://www.nps.or.kr/pnsinfo/databbs/getOHAF0275M1Detail.do?hmpgBbsCd=BS20240144&menuId=MN24001492&pstId=ZZ202600000000000619",
           "validationNote": ""
         }
       ],
-      "publishBy": "2026-12-28T09:00:00+09:00",
-      "whyNow": "2027년 1월 자동차세 연납 검색 수요에 대비해 신청 화면과 처리 기준을 먼저 정리할 시점",
+      "publishBy": "2026-12-18T09:00:00+09:00",
+      "whyNow": "2027년 시행을 앞두고 사전신청과 부모 대리신청 수요가 발생하는 시점이다.",
       "noveltyCovered": false,
-      "noveltyReason": "자동차세 연납은 자동차세 환급과 다른 신청 과업입니다.",
+      "noveltyReason": "국민연금 생애 첫 보험료 지원은 기존 기사와 다른 named program입니다.",
       "naverDemand": {
-        "keyword": "자동차세 연납 신청",
-        "measuredAt": "2026-12-16T09:31:02.692Z",
+        "keyword": "청년 생애 첫 국민연금 보험료 지원",
+        "measuredAt": "2026-12-17T01:47:27.493Z",
         "relatedKeywords": [
           {
-            "keyword": "자동차세연납신청",
-            "monthlyPc": 5,
-            "monthlyMobile": 5,
-            "monthlyTotal": 10,
+            "keyword": "청년생애첫국민연금보험료지원",
+            "monthlyPc": 10,
+            "monthlyMobile": 20,
+            "monthlyTotal": 30,
             "competition": "낮음",
             "averagePcClicks": 0,
             "averageMobileClicks": 0
@@ -1551,61 +1551,349 @@
         ],
         "trends": [
           {
-            "keyword": "자동차세 연납 신청",
-            "recentAverage": 40.06,
-            "previousAverage": 7.25,
-            "changePercent": 453,
-            "latestRatio": 68.43899
+            "keyword": "청년 생애 첫 국민연금 보험료 지원",
+            "recentAverage": 50,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 48.64864
           },
           {
-            "keyword": "자동차세연납신청",
-            "recentAverage": 40.06,
-            "previousAverage": 7.25,
-            "changePercent": 453,
-            "latestRatio": 68.43899
+            "keyword": "청년생애첫국민연금보험료지원",
+            "recentAverage": 50,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 48.64864
           }
         ],
         "warnings": [],
-        "representativeKeyword": "자동차세연납신청",
-        "monthlyPc": 5,
-        "monthlyMobile": 5,
-        "monthlyTotal": 10,
+        "representativeKeyword": "청년생애첫국민연금보험료지원",
+        "monthlyPc": 10,
+        "monthlyMobile": 20,
+        "monthlyTotal": 30,
         "competition": "낮음",
-        "volumeScore": 21
+        "volumeScore": 30
       },
       "isExistingTopic": false,
-      "score": 80,
-      "nearestExistingTitle": "자동차세 환급 신청방법｜차량 양도·폐차 후 위택스 환급금 조회",
-      "nearestExistingPermalink": "/car-tax-refund-application/",
-      "similarity": 0.34146341463414637,
+      "score": 83,
+      "nearestExistingTitle": "소상공인 고용보험료 지원 신청 방법과 지원비율·준비서류",
+      "nearestExistingPermalink": "/small-business-employment-insurance-support-guide/",
+      "similarity": 0.3181818181818182,
       "duplicatePenalty": 0,
       "riskPenalty": 0,
       "sourcePenalty": 0
     },
     {
-      "longevityScore": 72,
-      "competitionAngle": "서울시 전체 공영주차장을 요금·운영시간·실시간 주차면 기준으로 비교",
-      "monetizationScore": 76,
+      "longevityScore": 80,
+      "competitionAngle": "인감증명서 발급 통보와 인감변경 결과 통보를 실제 신청 단계별로 구분",
+      "monetizationScore": 72,
       "action": "new",
-      "monetizationSignal": "주차·자동차·지역 방문 광고 수요",
-      "siteFitScore": 92,
+      "monetizationSignal": "부동산·법률서류·보안 서비스 관련 광고 수요",
+      "siteFitScore": 94,
       "subKeywords": [
-        "서울 공영주차장 요금",
-        "서울 주차장 실시간",
-        "서울 공영주차장 운영시간",
-        "서울 주차정보"
+        "인감증명서 문자 알림",
+        "인감변경 통보",
+        "인감 발급사실 통보 신청",
+        "위임장 통보 신청"
       ],
       "riskLevel": "low",
       "existingPost": "",
-      "demandScore": 81,
-      "riskNote": "실시간 주차면은 작성 시점과 이용 시점이 다를 수 있음을 명시해야 함",
+      "demandScore": 85,
+      "riskNote": "시행령 개정안은 입법예고 단계이므로 확정 시행 여부를 본문에서 구분해야 함",
+      "topicType": "breaking",
+      "freshnessScore": 99,
+      "category": "civil-documents",
+      "sourceTrustScore": 99,
+      "demandSignal": "행정안전부가 2026년 12월 17일부터 40일간 개정안을 입법예고",
+      "readerValue": "현재 가능한 통보 서비스와 개정안의 변경점을 혼동하지 않도록 신청 경로를 정리할 수 있음",
+      "title": "인감증명서 발급사실 통보 신청방법과 인감변경 문자 알림 개정안",
+      "keyword": "인감증명서 발급사실 통보",
+      "sources": [
+        {
+          "sourceType": "official",
+          "title": "인감증명서 발급·인감변경 통보 확대",
+          "url": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131793",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131793",
+          "validationNote": ""
+        },
+        {
+          "sourceType": "official",
+          "title": "인감증명서 발급사실 통보 서비스",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17410000048&tp_seq=01",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17410000048&tp_seq=01",
+          "validationNote": ""
+        }
+      ],
+      "publishBy": "2026-12-18T10:00:00+09:00",
+      "whyNow": "입법예고 시작일 직후라 현행 서비스와 향후 변경사항을 설명할 시점이다.",
+      "noveltyCovered": false,
+      "noveltyReason": "인감증명서 발급사실 통보 서비스는 기존 인감증명서 발급 기사와 다른 reader task입니다.",
+      "naverDemand": {
+        "keyword": "인감증명서 발급사실 통보",
+        "measuredAt": "2026-12-17T01:47:28.010Z",
+        "relatedKeywords": [
+          {
+            "keyword": "인감증명서발급사실통보",
+            "monthlyPc": 10,
+            "monthlyMobile": 10,
+            "monthlyTotal": 20,
+            "competition": "낮음",
+            "averagePcClicks": 0,
+            "averageMobileClicks": 0
+          }
+        ],
+        "trends": [
+          {
+            "keyword": "인감증명서 발급사실 통보",
+            "recentAverage": 0,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 0
+          },
+          {
+            "keyword": "인감증명서발급사실통보",
+            "recentAverage": 0,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 0
+          }
+        ],
+        "warnings": [],
+        "representativeKeyword": "인감증명서발급사실통보",
+        "monthlyPc": 10,
+        "monthlyMobile": 10,
+        "monthlyTotal": 20,
+        "competition": "낮음",
+        "volumeScore": 26
+      },
+      "isExistingTopic": false,
+      "score": 80,
+      "nearestExistingTitle": "전입신고 통보서비스 신청 방법과 임대인·세대주 문자 알림",
+      "nearestExistingPermalink": "/move-in-report-notification-service/",
+      "similarity": 0.26666666666666666,
+      "duplicatePenalty": 0,
+      "riskPenalty": 0,
+      "sourcePenalty": 0
+    },
+    {
+      "longevityScore": 89,
+      "competitionAngle": "전자본인서명확인서와 방문용 본인서명사실확인서의 제출처·최초 승인 절차 비교",
+      "monetizationScore": 75,
+      "action": "new",
+      "monetizationSignal": "부동산·대출·행정서류 발급 관련 광고 적합성",
+      "siteFitScore": 95,
+      "subKeywords": [
+        "전자본인서명확인서 발급",
+        "본인서명사실확인서 인감증명서 차이",
+        "정부24 전자서명",
+        "최초 이용 승인"
+      ],
+      "riskLevel": "low",
+      "existingPost": "",
+      "demandScore": 82,
+      "riskNote": "제출기관이 인감증명서 대체를 허용하는지 확인하도록 안내 필요",
       "topicType": "evergreen",
-      "freshnessScore": 84,
+      "freshnessScore": 74,
+      "category": "civil-documents",
+      "sourceTrustScore": 99,
+      "demandSignal": "정부24에 인터넷 발급 민원이 제공되고 이용 승인·유효기간 조건이 명확함",
+      "readerValue": "방문 발급과 PC 인터넷 발급 중 본인 상황에 맞는 방법을 선택할 수 있음",
+      "title": "전자본인서명확인서 발급방법과 인감증명서 대체 가능 범위",
+      "keyword": "전자본인서명확인서 발급방법",
+      "sources": [
+        {
+          "sourceType": "official",
+          "title": "전자본인서명확인서 발급",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000048",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000048",
+          "validationNote": ""
+        },
+        {
+          "sourceType": "official",
+          "title": "본인서명사실확인서 발급",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000047",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000047",
+          "validationNote": ""
+        }
+      ],
+      "publishBy": "상시 발행 적합",
+      "whyNow": "인감증명서 온라인 발급 확대와 함께 대체 서류 검색 수요가 지속될 수 있다.",
+      "noveltyCovered": false,
+      "noveltyReason": "전자본인서명확인서 발급은 기존 인감증명서 기사와 다른 document/task입니다.",
+      "naverDemand": {
+        "keyword": "전자본인서명확인서 발급방법",
+        "measuredAt": "2026-12-17T01:47:28.543Z",
+        "relatedKeywords": [
+          {
+            "keyword": "전자본인서명확인서발급방법",
+            "monthlyPc": 50,
+            "monthlyMobile": 20,
+            "monthlyTotal": 70,
+            "competition": "중간",
+            "averagePcClicks": 0,
+            "averageMobileClicks": 0
+          }
+        ],
+        "trends": [
+          {
+            "keyword": "전자본인서명확인서 발급방법",
+            "recentAverage": 40.95,
+            "previousAverage": 55.24,
+            "changePercent": -25.9,
+            "latestRatio": 53.33333
+          },
+          {
+            "keyword": "전자본인서명확인서발급방법",
+            "recentAverage": 40.95,
+            "previousAverage": 55.24,
+            "changePercent": -25.9,
+            "latestRatio": 53.33333
+          }
+        ],
+        "warnings": [],
+        "representativeKeyword": "전자본인서명확인서발급방법",
+        "monthlyPc": 50,
+        "monthlyMobile": 20,
+        "monthlyTotal": 70,
+        "competition": "중간",
+        "volumeScore": 37
+      },
+      "isExistingTopic": false,
+      "score": 78,
+      "nearestExistingTitle": "인감증명서 인터넷 발급 방법과 온라인 불가 용도·수수료",
+      "nearestExistingPermalink": "/seal-certificate-online-issuance-guide/",
+      "similarity": 0.3,
+      "duplicatePenalty": 0,
+      "riskPenalty": 0,
+      "sourcePenalty": 0
+    },
+    {
+      "longevityScore": 82,
+      "competitionAngle": "QR 발급과 IC 주민등록증 방식, 휴대폰 교체·분실 시 재발급 차이를 집중 설명",
+      "monetizationScore": 76,
+      "action": "new",
+      "monetizationSignal": "모바일 인증·전자정부 서비스 광고 적합성",
+      "siteFitScore": 92,
+      "subKeywords": [
+        "모바일 주민등록증 재발급",
+        "모바일 주민등록증 휴대폰 분실",
+        "IC 주민등록증 발급",
+        "주민센터 QR 발급"
+      ],
+      "riskLevel": "low",
+      "existingPost": "",
+      "demandScore": 83,
+      "riskNote": "실물 주민등록증 재발급과 모바일 신분증 재발급을 구분해야 함",
+      "topicType": "evergreen",
+      "freshnessScore": 78,
+      "category": "civil-documents",
+      "sourceTrustScore": 99,
+      "demandSignal": "정부24가 QR 방식과 IC 방식의 발급·재발급 절차를 상세히 안내",
+      "readerValue": "휴대폰을 바꾸거나 잃어버렸을 때 재방문이 필요한지 미리 알 수 있음",
+      "title": "모바일 주민등록증 재발급 방법과 QR·IC 방식 차이",
+      "keyword": "모바일 주민등록증 재발급",
+      "sources": [
+        {
+          "sourceType": "official",
+          "title": "모바일 주민등록증 발급·재발급",
+          "url": "https://m.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17410000052&HighCtgCD=A01004",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://m.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17410000052&HighCtgCD=A01004",
+          "validationNote": ""
+        },
+        {
+          "sourceType": "official",
+          "title": "주민등록증 분실신고",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000019&HighCtgCD=A01010&t=",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000019&HighCtgCD=A01010&t=",
+          "validationNote": ""
+        }
+      ],
+      "publishBy": "상시 발행 적합",
+      "whyNow": "모바일 신분증 사용이 늘면서 휴대폰 교체·분실 후 처리 검색 의도가 뚜렷하다.",
+      "noveltyCovered": false,
+      "noveltyReason": "모바일 주민등록증 재발급·분실 대응은 기존 모바일 신분증 일반 발급 기사와 구체적 task가 다릅니다.",
+      "naverDemand": {
+        "keyword": "모바일 주민등록증 재발급",
+        "measuredAt": "2026-12-17T01:47:32.100Z",
+        "relatedKeywords": [
+          {
+            "keyword": "모바일주민등록증재발급",
+            "monthlyPc": 20,
+            "monthlyMobile": 50,
+            "monthlyTotal": 70,
+            "competition": "중간",
+            "averagePcClicks": 0,
+            "averageMobileClicks": 0
+          }
+        ],
+        "trends": [
+          {
+            "keyword": "모바일 주민등록증 재발급",
+            "recentAverage": 85.71,
+            "previousAverage": 83.33,
+            "changePercent": 2.9,
+            "latestRatio": 83.33333
+          },
+          {
+            "keyword": "모바일주민등록증재발급",
+            "recentAverage": 85.71,
+            "previousAverage": 83.33,
+            "changePercent": 2.9,
+            "latestRatio": 83.33333
+          }
+        ],
+        "warnings": [],
+        "representativeKeyword": "모바일주민등록증재발급",
+        "monthlyPc": 20,
+        "monthlyMobile": 50,
+        "monthlyTotal": 70,
+        "competition": "중간",
+        "volumeScore": 37
+      },
+      "isExistingTopic": false,
+      "score": 78,
+      "nearestExistingTitle": "고용보험 피보험자격 이력내역서 발급 방법과 상용·일용 차이",
+      "nearestExistingPermalink": "/employment-insurance-history-certificate-guide/",
+      "similarity": 0.25,
+      "duplicatePenalty": 0,
+      "riskPenalty": 0,
+      "sourcePenalty": 0
+    },
+    {
+      "longevityScore": 79,
+      "competitionAngle": "서울시 125개 공영주차장의 급지·5분 요금·할인 조건을 검색 가능한 표로 구성",
+      "monetizationScore": 73,
+      "action": "new",
+      "monetizationSignal": "주차앱·자동차보험·지역 상권 광고와 연계 가능",
+      "siteFitScore": 88,
+      "subKeywords": [
+        "서울 공영주차장 요금",
+        "서울 공영주차장 운영시간",
+        "다둥이 주차 할인",
+        "전기차 공영주차장 할인"
+      ],
+      "riskLevel": "low",
+      "existingPost": "",
+      "demandScore": 77,
+      "riskNote": "주차장별 운영시간과 요금은 변경될 수 있어 원문 링크와 기준일 표기 필요",
+      "topicType": "evergreen",
+      "freshnessScore": 86,
       "category": "local-information",
       "sourceTrustScore": 98,
-      "demandSignal": "서울시가 요금·운영시간·실시간 주차가능면수를 제공",
-      "readerValue": "목적지 주변에서 요금과 운영시간을 비교하고 공식 시스템으로 이동 가능",
-      "title": "서울 공영주차장 요금과 운영시간, 실시간 주차면 확인 방법",
+      "demandSignal": "서울시가 주차장별 위치·면수·요금·운영시간을 공식 공개",
+      "readerValue": "주차장별 요금과 경차·저공해차·다자녀 할인 조건을 비교할 수 있음",
+      "title": "서울 공영주차장 요금과 운영시간, 할인 대상 조회방법",
       "keyword": "서울 공영주차장 요금",
       "sources": [
         {
@@ -1619,21 +1907,21 @@
         },
         {
           "sourceType": "official",
-          "title": "서울주차정보안내시스템",
-          "url": "https://parking.seoul.go.kr/",
+          "title": "서울시설공단 주차장 안내",
+          "url": "https://www.sisul.or.kr",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://parking.seoul.go.kr/",
+          "finalUrl": "https://www.sisul.or.kr/",
           "validationNote": ""
         }
       ],
-      "publishBy": "상시 발행",
-      "whyNow": "서울시 공식 주차정보 시스템에서 요금·운영시간·실시간 정보 확인이 가능함",
+      "publishBy": "상시 발행 적합",
+      "whyNow": "서울시 공식 현황에 2026년 기준 주차장 수와 요금표가 갱신돼 지역 실용 콘텐츠로 만들기 좋다.",
       "noveltyCovered": false,
-      "noveltyReason": "서울 공영주차장 요금·운영시간·실시간 주차면 확인을 다룬 기존 글이 없습니다.",
+      "noveltyReason": "서울 공영주차장 요금·운영시간 조회는 기존 기사와 다른 지역·서비스 task입니다.",
       "naverDemand": {
         "keyword": "서울 공영주차장 요금",
-        "measuredAt": "2026-12-16T09:31:04.640Z",
+        "measuredAt": "2026-12-17T01:47:32.586Z",
         "relatedKeywords": [
           {
             "keyword": "서울공영주차장요금",
@@ -1648,17 +1936,17 @@
         "trends": [
           {
             "keyword": "서울 공영주차장 요금",
-            "recentAverage": 53.17,
-            "previousAverage": 38.89,
-            "changePercent": 36.7,
-            "latestRatio": 44.44444
+            "recentAverage": 56.35,
+            "previousAverage": 39.68,
+            "changePercent": 42,
+            "latestRatio": 55.55555
           },
           {
             "keyword": "서울공영주차장요금",
-            "recentAverage": 53.17,
-            "previousAverage": 38.89,
-            "changePercent": 36.7,
-            "latestRatio": 44.44444
+            "recentAverage": 56.35,
+            "previousAverage": 39.68,
+            "changePercent": 42,
+            "latestRatio": 55.55555
           }
         ],
         "warnings": [],
@@ -1671,368 +1959,265 @@
       },
       "isExistingTopic": false,
       "score": 78,
-      "nearestExistingTitle": "2026 황매산 철쭉 축제 일정 및 실시간 개화 주차 꿀팁 완벽 가이드",
-      "nearestExistingPermalink": "/2026-hwangmaesan-azalea-festival-guide/",
-      "similarity": 0.16666666666666666,
+      "nearestExistingTitle": "전기차 환경부카드 발급방법 요금 사용방법 및 할인 혜택 정리",
+      "nearestExistingPermalink": "/ev-environmental-card-guide-details/",
+      "similarity": 0.25,
       "duplicatePenalty": 0,
       "riskPenalty": 0,
       "sourcePenalty": 0
     },
     {
-      "longevityScore": 82,
-      "competitionAngle": "병역사항 제출이 필요한 취업·대출·공공기관 업무별로 필요한 증명 유형을 비교",
-      "monetizationScore": 68,
+      "longevityScore": 83,
+      "competitionAngle": "방문용 본인서명사실확인서와 전자본인서명확인서를 수수료·제출처·신청방식별 비교",
+      "monetizationScore": 73,
       "action": "new",
-      "monetizationSignal": "정부24 민원 발급·인증서·서류 제출 수요",
-      "siteFitScore": 94,
+      "monetizationSignal": "서류 발급·부동산 행정 광고 수요",
+      "siteFitScore": 93,
       "subKeywords": [
-        "병적증명서 인터넷 발급",
-        "병적증명서 영문",
-        "병적증명서 대리발급",
-        "병적증명서 수수료"
+        "본인서명사실확인서 무료",
+        "인감증명서 대체서류",
+        "본인서명사실확인서 준비물",
+        "전자본인서명확인서 차이"
       ],
       "riskLevel": "low",
       "existingPost": "",
       "demandScore": 78,
-      "riskNote": "발급 유형별 처리기간과 제출처 요구사항은 기관별 확인 필요",
+      "riskNote": "민간기관·개인 간 거래에서 사용 가능 범위는 제출기관 확인 필요",
       "topicType": "evergreen",
-      "freshnessScore": 72,
+      "freshnessScore": 77,
       "category": "civil-documents",
-      "sourceTrustScore": 98,
-      "demandSignal": "정부24 민원 페이지가 2026년 12월 4일 갱신됨",
-      "readerValue": "온라인·방문·무인발급기 차이와 영문 발급 여부를 한 번에 확인할 수 있음",
-      "title": "병적증명서 인터넷 발급 방법, 영문·대리신청·수수료 정리",
-      "keyword": "병적증명서 인터넷 발급",
+      "sourceTrustScore": 99,
+      "demandSignal": "정부24가 방문용과 전자 발급 민원을 각각 제공하고 무료 조건을 안내",
+      "readerValue": "인감도장이 없을 때 사용할 수 있는 대체 서류와 방문 필요 여부를 판단할 수 있음",
+      "title": "본인서명사실확인서 발급방법과 인감증명서 대체 여부",
+      "keyword": "본인서명사실확인서 발급방법",
       "sources": [
         {
           "sourceType": "official",
-          "title": "병적증명서 발급 정부24",
-          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13000000016&HighCtgCD=A01002&tp_seq=02",
+          "title": "본인서명사실확인서 발급",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000047",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13000000016&HighCtgCD=A01002&tp_seq=02",
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000047",
           "validationNote": ""
         },
         {
-          "sourceType": "trend",
-          "title": "병적증명서 발급 공식 민원 검색",
-          "url": "https://www.gov.kr/search?srhQuery=%EB%B3%91%EC%A0%81%EC%A6%9D%EB%AA%85%EC%84%9C",
+          "sourceType": "official",
+          "title": "전자본인서명확인서 발급",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000048",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://plus.gov.kr/search/?srhQuery=%EB%B3%91%EC%A0%81%EC%A6%9D%EB%AA%85%EC%84%9C",
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13110000048",
           "validationNote": ""
         }
       ],
-      "publishBy": "상시 발행",
-      "whyNow": "정부24 페이지의 최근 변경 내용을 반영해 온라인 발급 절차를 정리할 수 있음",
+      "publishBy": "상시 발행 적합",
+      "whyNow": "인감 관련 제도 보도와 함께 대체 서류를 찾는 독자의 실무 수요가 커질 가능성이 있다.",
       "noveltyCovered": false,
-      "noveltyReason": "병적증명서 발급이라는 명확한 주제를 다룬 기존 글이 없습니다.",
+      "noveltyReason": "본인서명사실확인서 발급은 전자본인서명확인서 및 인감증명서 기사와 구별되는 document입니다.",
       "naverDemand": {
-        "keyword": "병적증명서 인터넷 발급",
-        "measuredAt": "2026-12-16T09:31:01.204Z",
+        "keyword": "본인서명사실확인서 발급방법",
+        "measuredAt": "2026-12-17T01:47:33.068Z",
         "relatedKeywords": [
           {
-            "keyword": "병적증명서인터넷발급",
-            "monthlyPc": 30,
-            "monthlyMobile": 10,
-            "monthlyTotal": 40,
-            "competition": "낮음",
+            "keyword": "본인서명사실확인서발급방법",
+            "monthlyPc": 100,
+            "monthlyMobile": 60,
+            "monthlyTotal": 160,
+            "competition": "높음",
             "averagePcClicks": 0,
-            "averageMobileClicks": 0
+            "averageMobileClicks": 0.4
           }
         ],
         "trends": [
           {
-            "keyword": "병적증명서 인터넷 발급",
-            "recentAverage": 88.89,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 83.33333
+            "keyword": "본인서명사실확인서 발급방법",
+            "recentAverage": 66.07,
+            "previousAverage": 43.75,
+            "changePercent": 51,
+            "latestRatio": 75
           },
           {
-            "keyword": "병적증명서인터넷발급",
-            "recentAverage": 88.89,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 83.33333
+            "keyword": "본인서명사실확인서발급방법",
+            "recentAverage": 66.07,
+            "previousAverage": 43.75,
+            "changePercent": 51,
+            "latestRatio": 75
           }
         ],
         "warnings": [],
-        "representativeKeyword": "병적증명서인터넷발급",
-        "monthlyPc": 30,
-        "monthlyMobile": 10,
-        "monthlyTotal": 40,
-        "competition": "낮음",
-        "volumeScore": 32
+        "representativeKeyword": "본인서명사실확인서발급방법",
+        "monthlyPc": 100,
+        "monthlyMobile": 60,
+        "monthlyTotal": 160,
+        "competition": "높음",
+        "volumeScore": 44
       },
       "isExistingTopic": false,
-      "score": 74,
-      "nearestExistingTitle": "외국인등록 사실증명 인터넷 발급방법, 수수료·대리신청 서류 정리",
-      "nearestExistingPermalink": "/foreign-registration-fact-certificate/",
-      "similarity": 0.5,
+      "score": 78,
+      "nearestExistingTitle": "인감증명서 인터넷 발급 방법과 온라인 불가 용도·수수료",
+      "nearestExistingPermalink": "/seal-certificate-online-issuance-guide/",
+      "similarity": 0.3076923076923077,
       "duplicatePenalty": 0,
       "riskPenalty": 0,
       "sourcePenalty": 0
     },
     {
-      "longevityScore": 80,
-      "competitionAngle": "직장가입자와 지역가입자 계산 구조를 분리하고 2027년 적용 여부를 확인하는 방법 제공",
-      "monetizationScore": 77,
+      "longevityScore": 88,
+      "competitionAngle": "상속순위별 신청 가능 여부, 조회 대상 기관, 신청기한을 표로 제공",
+      "monetizationScore": 70,
       "action": "new",
-      "monetizationSignal": "건강보험료 고지·급여 실수령액 관련 금융 광고 수요",
-      "siteFitScore": 88,
+      "monetizationSignal": "상속·세무·법률 행정서비스 광고 적합성",
+      "siteFitScore": 91,
       "subKeywords": [
-        "2027 건강보험료율",
-        "건강보험료 인상 여부",
-        "직장가입자 보험료 계산",
-        "지역가입자 보험료 계산"
+        "안심상속 신청방법",
+        "사망자 재산조회",
+        "상속인 금융거래 조회",
+        "방계혈족 재산조회"
       ],
       "riskLevel": "medium",
       "existingPost": "",
-      "demandScore": 79,
-      "riskNote": "보험료율·부과 기준은 법령 개정 여부를 기준일에 재검증해야 함",
-      "topicType": "breaking",
-      "freshnessScore": 91,
-      "category": "tax-finance",
-      "sourceTrustScore": 96,
-      "demandSignal": "국민건강보험법 시행령에 보험료율이 규정되어 있음",
-      "readerValue": "월급명세서와 지역보험료 고지서를 기준으로 변동 여부를 확인하는 방법 제공",
-      "title": "2027년 건강보험료율과 직장·지역가입자 보험료 확인법",
-      "keyword": "2027 건강보험료율",
+      "demandScore": 84,
+      "riskNote": "상속순위와 개별 금융조회 절차는 법령·기관별 차이가 있으므로 단정 금지",
+      "topicType": "evergreen",
+      "freshnessScore": 78,
+      "category": "civil-documents",
+      "sourceTrustScore": 99,
+      "demandSignal": "정부24가 금융·토지·자동차·세금·연금 조회를 통합 민원으로 제공",
+      "readerValue": "사망신고 뒤 정부24에서 신청할 수 있는 대상과 별도 조회가 필요한 경우를 구분할 수 있음",
+      "title": "안심상속 원스톱서비스 신청방법과 사망자 재산조회 대상·기한",
+      "keyword": "안심상속 원스톱서비스",
       "sources": [
         {
           "sourceType": "official",
-          "title": "국민건강보험법 시행령 보험료율",
-          "url": "https://www.nhis.or.kr/lm/lmxsrv/law/lawLinkContentView.do?LINKCODE=c004400000&SEQ=28",
+          "title": "사망자 및 피후견인 등 재산조회 통합처리 신청",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001&tp_seq=01",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://www.nhis.or.kr/lm/lmxsrv/law/lawLinkContentView.do?LINKCODE=c004400000&SEQ=28",
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001&tp_seq=01",
           "validationNote": ""
         },
         {
           "sourceType": "official",
-          "title": "국민건강보험공단",
-          "url": "https://www.nhis.or.kr/",
+          "title": "금융감독원 상속인 금융거래 조회 안내",
+          "url": "https://www.fss.or.kr",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://www.nhis.or.kr/",
+          "finalUrl": "https://www.fss.or.kr/fss/main/main.do?menuNo=200000",
+          "validationNote": ""
+        }
+      ],
+      "publishBy": "상시 발행 적합",
+      "whyNow": "사망자 재산조회 제도 변경 보도가 나온 직후 신청 절차를 정리할 수 있다.",
+      "noveltyCovered": false,
+      "noveltyReason": "안심상속 원스톱서비스와 사망자 재산조회는 기존 목록에 없습니다.",
+      "naverDemand": {
+        "keyword": "안심상속 원스톱서비스",
+        "measuredAt": "2026-12-17T01:47:29.589Z",
+        "relatedKeywords": [
+          {
+            "keyword": "안심상속원스톱서비스",
+            "monthlyPc": 1600,
+            "monthlyMobile": 1190,
+            "monthlyTotal": 2790,
+            "competition": "중간",
+            "averagePcClicks": 3.9,
+            "averageMobileClicks": 8
+          }
+        ],
+        "trends": [
+          {
+            "keyword": "안심상속 원스톱서비스",
+            "recentAverage": 50.68,
+            "previousAverage": 47.62,
+            "changePercent": 6.4,
+            "latestRatio": 60.199
+          },
+          {
+            "keyword": "안심상속원스톱서비스",
+            "recentAverage": 50.68,
+            "previousAverage": 47.62,
+            "changePercent": 6.4,
+            "latestRatio": 60.199
+          }
+        ],
+        "warnings": [],
+        "representativeKeyword": "안심상속원스톱서비스",
+        "monthlyPc": 1600,
+        "monthlyMobile": 1190,
+        "monthlyTotal": 2790,
+        "competition": "중간",
+        "volumeScore": 69
+      },
+      "isExistingTopic": false,
+      "score": 77,
+      "nearestExistingTitle": "2026 의료급여 신청방법과 대상 기준 정리",
+      "nearestExistingPermalink": "/2026-medical-benefits-application-method/",
+      "similarity": 0.2857142857142857,
+      "duplicatePenalty": 0,
+      "riskPenalty": 5,
+      "sourcePenalty": 0
+    }
+  ],
+  "rejectedTopics": [
+    {
+      "longevityScore": 84,
+      "competitionAngle": "회사 등록일과 근로자 동의일을 분리해 연말정산 일괄제공 오류를 예방",
+      "monetizationScore": 82,
+      "action": "new",
+      "monetizationSignal": "세무·급여·간편인증 서비스 광고 수요",
+      "siteFitScore": 90,
+      "subKeywords": [
+        "연말정산 일괄제공 동의",
+        "2027 연말정산 자료 제공",
+        "홈택스 일괄제공",
+        "근로자 동의 방법"
+      ],
+      "riskLevel": "low",
+      "existingPost": "/year-end-tax-settlement-simplification/",
+      "demandScore": 92,
+      "riskNote": "회사가 서비스를 사용하지 않으면 일반 간소화 자료 제출 절차가 적용됨",
+      "topicType": "seasonal",
+      "freshnessScore": 96,
+      "category": "tax-finance",
+      "sourceTrustScore": 99,
+      "demandSignal": "국세청이 2027년 1월 일정과 근로자 동의 절차를 공식 안내",
+      "readerValue": "근로자 동의와 회사 명단 등록의 마감 차이를 확인하고 홈택스에서 처리할 수 있음",
+      "title": "2027 연말정산 일괄제공 동의방법과 회사 등록 일정",
+      "keyword": "연말정산 일괄제공 동의방법",
+      "sources": [
+        {
+          "sourceType": "official",
+          "title": "연말정산을 더 편리하게, 일괄제공 서비스 이용 안내",
+          "url": "https://i.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356610",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://i.nts.go.kr/nts/na/ntt/selectNttInfo.do?bbsId=1028&mi=2201&nttSn=1356610",
+          "validationNote": ""
+        },
+        {
+          "sourceType": "official",
+          "title": "연말정산 일괄제공 서비스 이용 안내",
+          "url": "https://t.nts.go.kr/yeongju/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://t.nts.go.kr/yeongju/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610",
           "validationNote": ""
         }
       ],
       "publishBy": "2026-12-22T09:00:00+09:00",
-      "whyNow": "연말 급여·보험료 변경을 확인하려는 독자가 늘어나는 시기이며 법령 기준을 직접 확인할 수 있음",
-      "noveltyCovered": false,
-      "noveltyReason": "2027년 건강보험료율 및 가입자별 계산을 다룬 기존 글이 없습니다.",
+      "whyNow": "근로자 동의 마감일이 2027년 1월 19일로 안내돼 연말 전에 준비 콘텐츠가 필요하다.",
+      "noveltyCovered": true,
+      "noveltyReason": "연말정산 일괄제공 동의와 회사 등록 절차를 이미 다룹니다.",
       "naverDemand": {
-        "keyword": "2027 건강보험료율",
-        "measuredAt": "2026-12-16T09:31:03.174Z",
+        "keyword": "연말정산 일괄제공 동의방법",
+        "measuredAt": "2026-12-17T01:47:30.455Z",
         "relatedKeywords": [
           {
-            "keyword": "2027건강보험료율",
-            "monthlyPc": 70,
-            "monthlyMobile": 10,
-            "monthlyTotal": 80,
-            "competition": "높음",
-            "averagePcClicks": 0,
-            "averageMobileClicks": 0
-          }
-        ],
-        "trends": [
-          {
-            "keyword": "2027 건강보험료율",
-            "recentAverage": 90.48,
-            "previousAverage": 83.33,
-            "changePercent": 8.6,
-            "latestRatio": 83.33333
-          },
-          {
-            "keyword": "2027건강보험료율",
-            "recentAverage": 90.48,
-            "previousAverage": 83.33,
-            "changePercent": 8.6,
-            "latestRatio": 83.33333
-          }
-        ],
-        "warnings": [],
-        "representativeKeyword": "2027건강보험료율",
-        "monthlyPc": 70,
-        "monthlyMobile": 10,
-        "monthlyTotal": 80,
-        "competition": "높음",
-        "volumeScore": 38
-      },
-      "isExistingTopic": false,
-      "score": 74,
-      "nearestExistingTitle": "고유가 지원금 보험료 직장·지역별 선정 기준 총정리",
-      "nearestExistingPermalink": "/high-oil-subsidy-health-insurance-premium/",
-      "similarity": 0.29411764705882354,
-      "duplicatePenalty": 0,
-      "riskPenalty": 5,
-      "sourcePenalty": 0
-    },
-    {
-      "longevityScore": 70,
-      "competitionAngle": "서울 겨울철 대책을 쉼터·제설·대중교통 운행정보 조회 절차로 재구성",
-      "monetizationScore": 64,
-      "action": "new",
-      "monetizationSignal": "겨울 생활안전·지역 서비스 검색 수요",
-      "siteFitScore": 91,
-      "subKeywords": [
-        "서울 한파쉼터",
-        "서울 온기소",
-        "서울 제설 현황",
-        "서울 폭설 대중교통"
-      ],
-      "riskLevel": "low",
-      "existingPost": "",
-      "demandScore": 77,
-      "riskNote": "쉼터 운영 여부와 위치는 자치구별 변동 가능성이 있음",
-      "topicType": "seasonal",
-      "freshnessScore": 93,
-      "category": "local-information",
-      "sourceTrustScore": 98,
-      "demandSignal": "서울시가 2026년 11월 15일부터 2027년 3월 15일까지 겨울철 종합대책을 운영",
-      "readerValue": "한파쉼터·제설 현황·교통정보를 각각 어디서 확인하는지 안내",
-      "title": "서울 한파쉼터와 제설 현황 확인 방법, 폭설 때 대중교통 정보",
-      "keyword": "서울 한파쉼터",
-      "sources": [
-        {
-          "sourceType": "official",
-          "title": "서울시 겨울철 종합대책",
-          "url": "https://scpm.seoul.go.kr/seoul-policy/evt0323",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://scpm.seoul.go.kr/seoul-policy/evt0323",
-          "validationNote": ""
-        },
-        {
-          "sourceType": "official",
-          "title": "서울시 겨울철 안전대책",
-          "url": "https://www.seoul.go.kr/story/safewinter/pc.html",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://www.seoul.go.kr/story/safewinter/pc.html",
-          "validationNote": ""
-        },
-        {
-          "sourceType": "official",
-          "title": "서울 안전누리 제설 현황",
-          "url": "https://safecity.seoul.go.kr/news/dist/snowDmg/newsDistSnowDmgList.page",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://safecity.seoul.go.kr/news/dist/snowDmg/newsDistSnowDmgList.page",
-          "validationNote": ""
-        }
-      ],
-      "publishBy": "2026-12-17T09:00:00+09:00",
-      "whyNow": "겨울철 종합대책 기간이 진행 중이고 실제 이용 가능한 공식 조회 채널이 있음",
-      "noveltyCovered": false,
-      "noveltyReason": "서울 한파쉼터·제설·폭설 대중교통 정보는 기존 축제·교통 관련 글과 다른 주제입니다.",
-      "naverDemand": {
-        "keyword": "서울 한파쉼터",
-        "measuredAt": "2026-12-16T09:31:05.138Z",
-        "relatedKeywords": [
-          {
-            "keyword": "서울한파쉼터",
-            "monthlyPc": 5,
-            "monthlyMobile": 5,
-            "monthlyTotal": 10,
-            "competition": "낮음",
-            "averagePcClicks": 0,
-            "averageMobileClicks": 0
-          }
-        ],
-        "trends": [
-          {
-            "keyword": "서울 한파쉼터",
-            "recentAverage": 100,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 100
-          },
-          {
-            "keyword": "서울한파쉼터",
-            "recentAverage": 100,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 100
-          }
-        ],
-        "warnings": [],
-        "representativeKeyword": "서울한파쉼터",
-        "monthlyPc": 5,
-        "monthlyMobile": 5,
-        "monthlyTotal": 10,
-        "competition": "낮음",
-        "volumeScore": 21
-      },
-      "isExistingTopic": false,
-      "score": 74,
-      "nearestExistingTitle": "2026 MASAYA 서울 콘서트 예매와 스카이아트홀 공연 일정",
-      "nearestExistingPermalink": "/2026-masaya-birthday-concert-seoul/",
-      "similarity": 0.125,
-      "duplicatePenalty": 0,
-      "riskPenalty": 0,
-      "sourcePenalty": 0
-    },
-    {
-      "longevityScore": 84,
-      "competitionAngle": "장애인 등록증과 장애인증명서를 구분하고 제출처별 발급 형태를 설명",
-      "monetizationScore": 65,
-      "action": "new",
-      "monetizationSignal": "복지서비스 신청에 필요한 증명서 발급 검색 수요",
-      "siteFitScore": 93,
-      "subKeywords": [
-        "장애인증명서 온라인 발급",
-        "장애인증명서 무인발급기",
-        "장애인증명서 제출처",
-        "장애인증명서 수수료"
-      ],
-      "riskLevel": "low",
-      "existingPost": "",
-      "demandScore": 76,
-      "riskNote": "복지서비스별로 장애인등록증을 요구하는지 증명서를 요구하는지 다를 수 있음",
-      "topicType": "evergreen",
-      "freshnessScore": 60,
-      "category": "civil-documents",
-      "sourceTrustScore": 98,
-      "demandSignal": "정부24에서 인터넷·방문·우편·무인발급기 발급 가능",
-      "readerValue": "수수료, 구비서류, 온라인 신청 제한을 실무형 체크리스트로 제공",
-      "title": "장애인증명서 인터넷 발급 방법과 제출처별 준비서류",
-      "keyword": "장애인증명서 인터넷 발급",
-      "sources": [
-        {
-          "sourceType": "official",
-          "title": "장애인증명서 발급 정부24",
-          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000273&HighCtgCD=A05001",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=14600000273&HighCtgCD=A05001",
-          "validationNote": ""
-        },
-        {
-          "sourceType": "trend",
-          "title": "장애인증명서 정부24 검색",
-          "url": "https://www.gov.kr/search?srhQuery=%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%A6%9D%EB%AA%85%EC%84%9C",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://plus.gov.kr/search/?srhQuery=%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%A6%9D%EB%AA%85%EC%84%9C",
-          "validationNote": ""
-        }
-      ],
-      "publishBy": "상시 발행",
-      "whyNow": "공식 민원 페이지에서 발급 방식과 무수수료 조건을 확인할 수 있음",
-      "noveltyCovered": false,
-      "noveltyReason": "장애인증명서 인터넷 발급을 다룬 기존 글이 없습니다.",
-      "naverDemand": {
-        "keyword": "장애인증명서 인터넷 발급",
-        "measuredAt": "2026-12-16T09:31:02.194Z",
-        "relatedKeywords": [
-          {
-            "keyword": "장애인증명서인터넷발급",
-            "monthlyPc": 40,
-            "monthlyMobile": 10,
-            "monthlyTotal": 50,
+            "keyword": "연말정산일괄제공동의방법",
+            "monthlyPc": 160,
+            "monthlyMobile": 30,
+            "monthlyTotal": 190,
             "competition": "중간",
             "averagePcClicks": 0,
             "averageMobileClicks": 0
@@ -2040,481 +2225,95 @@
         ],
         "trends": [
           {
-            "keyword": "장애인증명서 인터넷 발급",
-            "recentAverage": 91.67,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 83.33333
+            "keyword": "연말정산 일괄제공 동의방법",
+            "recentAverage": 26.46,
+            "previousAverage": 37.04,
+            "changePercent": -28.6,
+            "latestRatio": 18.51851
           },
           {
-            "keyword": "장애인증명서인터넷발급",
-            "recentAverage": 91.67,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 83.33333
+            "keyword": "연말정산일괄제공동의방법",
+            "recentAverage": 26.46,
+            "previousAverage": 37.04,
+            "changePercent": -28.6,
+            "latestRatio": 18.51851
           }
         ],
         "warnings": [],
-        "representativeKeyword": "장애인증명서인터넷발급",
-        "monthlyPc": 40,
-        "monthlyMobile": 10,
-        "monthlyTotal": 50,
+        "representativeKeyword": "연말정산일괄제공동의방법",
+        "monthlyPc": 160,
+        "monthlyMobile": 30,
+        "monthlyTotal": 190,
         "competition": "중간",
-        "volumeScore": 34
+        "volumeScore": 46
       },
-      "isExistingTopic": false,
-      "score": 72,
-      "nearestExistingTitle": "한부모가족 증명서 인터넷 발급 방법과 발급 대상·제출처",
-      "nearestExistingPermalink": "/single-parent-family-certificate-guide/",
-      "similarity": 0.5128205128205128,
-      "duplicatePenalty": 0,
-      "riskPenalty": 0,
-      "sourcePenalty": 0
-    },
-    {
-      "longevityScore": 78,
-      "competitionAngle": "장기요양보험료율 자체와 건강보험료에 연동되는 계산 방식을 분리",
-      "monetizationScore": 73,
-      "action": "new",
-      "monetizationSignal": "보험료·노인돌봄 비용 관련 검색 수요",
-      "siteFitScore": 86,
-      "subKeywords": [
-        "2027 장기요양보험료율",
-        "장기요양보험료 계산",
-        "건강보험료 장기요양보험료",
-        "노인장기요양보험료"
-      ],
-      "riskLevel": "medium",
-      "existingPost": "",
-      "demandScore": 73,
-      "riskNote": "연도별 고시와 실제 고지서 반영 시점을 구분해야 함",
-      "topicType": "breaking",
-      "freshnessScore": 87,
-      "category": "tax-finance",
-      "sourceTrustScore": 96,
-      "demandSignal": "노인장기요양보험법 시행령에 보험료율이 고시됨",
-      "readerValue": "건강보험료와 함께 빠져나가는 장기요양보험료의 계산 구조를 설명",
-      "title": "2027년 장기요양보험료율 확인과 건강보험료 계산 방법",
-      "keyword": "2027 장기요양보험료율",
-      "sources": [
-        {
-          "sourceType": "official",
-          "title": "노인장기요양보험법 시행령 보험료율",
-          "url": "https://www.nhis.or.kr/lm/lmxsrv/law/lawLinkContentView.do?LINKCODE=c000400000&SEQ=31",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://www.nhis.or.kr/lm/lmxsrv/law/lawLinkContentView.do?LINKCODE=c000400000&SEQ=31",
-          "validationNote": ""
-        },
-        {
-          "sourceType": "official",
-          "title": "국민건강보험공단",
-          "url": "https://www.nhis.or.kr/",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://www.nhis.or.kr/",
-          "validationNote": ""
-        }
-      ],
-      "publishBy": "2026-12-23T09:00:00+09:00",
-      "whyNow": "연말 보험료 변경 확인 수요와 고지서 비교형 검색 의도가 분명함",
-      "noveltyCovered": false,
-      "noveltyReason": "장기요양보험료율은 건강보험료 관련 기존 글과 구별되는 명확한 주제입니다.",
-      "naverDemand": {
-        "keyword": "2027 장기요양보험료율",
-        "measuredAt": "2026-12-16T09:31:03.654Z",
-        "relatedKeywords": [
-          {
-            "keyword": "2027장기요양보험료율",
-            "monthlyPc": 120,
-            "monthlyMobile": 10,
-            "monthlyTotal": 130,
-            "competition": "높음",
-            "averagePcClicks": 0,
-            "averageMobileClicks": 0
-          }
-        ],
-        "trends": [
-          {
-            "keyword": "2027 장기요양보험료율",
-            "recentAverage": 48.81,
-            "previousAverage": 55.95,
-            "changePercent": -12.8,
-            "latestRatio": 50
-          },
-          {
-            "keyword": "2027장기요양보험료율",
-            "recentAverage": 48.81,
-            "previousAverage": 55.95,
-            "changePercent": -12.8,
-            "latestRatio": 50
-          }
-        ],
-        "warnings": [],
-        "representativeKeyword": "2027장기요양보험료율",
-        "monthlyPc": 120,
-        "monthlyMobile": 10,
-        "monthlyTotal": 130,
-        "competition": "높음",
-        "volumeScore": 42
-      },
-      "isExistingTopic": false,
-      "score": 72,
-      "nearestExistingTitle": "건강보험료 납부확인서 인터넷 발급과 팩스 제출 방법",
-      "nearestExistingPermalink": "/health-insurance-payment-certificate-guide/",
-      "similarity": 0.25,
-      "duplicatePenalty": 0,
-      "riskPenalty": 5,
-      "sourcePenalty": 0
-    },
-    {
-      "longevityScore": 78,
-      "competitionAngle": "분실·훼손 상황별 신청 경로와 한글·영문 전역증 차이를 표로 구성",
-      "monetizationScore": 62,
-      "action": "new",
-      "monetizationSignal": "정부24 민원 검색과 병역 관련 서류 제출 수요",
-      "siteFitScore": 91,
-      "subKeywords": [
-        "전역증 재발급",
-        "병역증 재발급 온라인",
-        "영문 전역증",
-        "병역증 분실"
-      ],
-      "riskLevel": "low",
-      "existingPost": "",
-      "demandScore": 70,
-      "riskNote": "본인 신청과 대리 신청 가능 범위를 구분해야 함",
-      "topicType": "evergreen",
-      "freshnessScore": 67,
-      "category": "civil-documents",
-      "sourceTrustScore": 98,
-      "demandSignal": "정부24에 인터넷·방문·우편 민원으로 등록",
-      "readerValue": "분실한 병역증·전역증을 어디서 어떤 서류로 재발급받는지 안내",
-      "title": "병역증·전역증 재발급 방법, 온라인 신청과 영문 발급 여부",
-      "keyword": "전역증 재발급",
-      "sources": [
-        {
-          "sourceType": "official",
-          "title": "병역증 및 전역증 재발급 신청 정부24",
-          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13000000007&HighCtgCD=A01002&tp_seq=",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13000000007&HighCtgCD=A01002&tp_seq=",
-          "validationNote": ""
-        },
-        {
-          "sourceType": "trend",
-          "title": "병역증 재발급 정부24 검색",
-          "url": "https://www.gov.kr/search?srhQuery=%EB%B3%91%EC%97%AD%EC%A6%9D%20%EC%9E%AC%EB%B0%9C%EA%B8%89",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://plus.gov.kr/search/?srhQuery=%EB%B3%91%EC%97%AD%EC%A6%9D%20%EC%9E%AC%EB%B0%9C%EA%B8%89",
-          "validationNote": ""
-        }
-      ],
-      "publishBy": "상시 발행",
-      "whyNow": "병역 관련 증빙을 온라인으로 처리하려는 수요가 지속되고 공식 민원 정보가 확인됨",
-      "noveltyCovered": false,
-      "noveltyReason": "병역증·전역증 재발급은 기존 여권·카드·자격증 재발급 글과 다른 명확한 주제입니다.",
-      "naverDemand": {
-        "keyword": "전역증 재발급",
-        "measuredAt": "2026-12-16T09:31:01.706Z",
-        "relatedKeywords": [
-          {
-            "keyword": "전역증재발급",
-            "monthlyPc": 5,
-            "monthlyMobile": 5,
-            "monthlyTotal": 10,
-            "competition": "낮음",
-            "averagePcClicks": 0,
-            "averageMobileClicks": 0
-          }
-        ],
-        "trends": [
-          {
-            "keyword": "전역증 재발급",
-            "recentAverage": 36.9,
-            "previousAverage": 32.94,
-            "changePercent": 12,
-            "latestRatio": 36.11111
-          },
-          {
-            "keyword": "전역증재발급",
-            "recentAverage": 36.9,
-            "previousAverage": 32.94,
-            "changePercent": 12,
-            "latestRatio": 36.11111
-          }
-        ],
-        "warnings": [],
-        "representativeKeyword": "전역증재발급",
-        "monthlyPc": 5,
-        "monthlyMobile": 5,
-        "monthlyTotal": 10,
-        "competition": "낮음",
-        "volumeScore": 21
-      },
-      "isExistingTopic": false,
-      "score": 69,
-      "nearestExistingTitle": "여권 재발급 온라인 신청 조건과 사진 규격·수령 방법",
-      "nearestExistingPermalink": "/passport-online-reissue-guide/",
-      "similarity": 0.3783783783783784,
-      "duplicatePenalty": 0,
+      "isExistingTopic": true,
+      "score": 71,
+      "nearestExistingTitle": "연말정산 간소화 일괄제공 서비스 신청 방법 총정리",
+      "nearestExistingPermalink": "/year-end-tax-settlement-simplification/",
+      "similarity": 0.375,
+      "duplicatePenalty": 13,
       "riskPenalty": 0,
       "sourcePenalty": 0
     },
     {
       "longevityScore": 74,
-      "competitionAngle": "2027년 1월 1일 시행 예정 소득세법령을 개정 전후 표로 정리",
-      "monetizationScore": 83,
+      "competitionAngle": "국세증명·사실증명·지방세 증명서의 용도를 구분하는 제출서류 선택표 제공",
+      "monetizationScore": 80,
       "action": "new",
-      "monetizationSignal": "세금 신고·공제·부동산 세무 광고 수요",
+      "monetizationSignal": "대출·임대차·사업자 금융서류 광고 수요",
       "siteFitScore": 90,
       "subKeywords": [
-        "2027 소득세법 개정",
-        "2027년 세법 시행령",
-        "2027 세금 달라지는 점",
-        "소득세법 시행일"
-      ],
-      "riskLevel": "high",
-      "existingPost": "",
-      "demandScore": 82,
-      "riskNote": "공포된 법령과 시행령을 구분하고 미확정 정책 보도는 제외해야 함",
-      "topicType": "breaking",
-      "freshnessScore": 94,
-      "category": "tax-finance",
-      "sourceTrustScore": 99,
-      "demandSignal": "국가법령정보센터에 2027년 1월 1일 시행 예정 법령이 검색됨",
-      "readerValue": "개정 내용을 납세자 행동 항목과 적용 시기로 바꿔 설명할 수 있음",
-      "title": "2027년 1월 1일부터 시행되는 소득세법령 확인법",
-      "keyword": "2027 소득세법 개정",
-      "sources": [
-        {
-          "sourceType": "official",
-          "title": "국가법령정보센터 소득세법 시행령 검색",
-          "url": "https://www.law.go.kr/lsSc.do?query=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://www.law.go.kr/lsSc.do?query=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95%20%EC%8B%9C%ED%96%89%EB%A0%B9",
-          "validationNote": ""
-        },
-        {
-          "sourceType": "official",
-          "title": "국가법령정보센터 소득세법 검색",
-          "url": "https://www.law.go.kr/lsSc.do?query=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://www.law.go.kr/lsSc.do?query=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95",
-          "validationNote": ""
-        }
-      ],
-      "publishBy": "2026-12-24T09:00:00+09:00",
-      "whyNow": "2027년 시행 예정 법령이 이미 공시되어 연말 세무 검색 수요에 대응 가능",
-      "noveltyCovered": false,
-      "noveltyReason": "2027년 소득세법령 개정 확인은 기존 교통법·부동산 세제 글과 다른 주제입니다.",
-      "naverDemand": {
-        "keyword": "2027 소득세법 개정",
-        "measuredAt": "2026-12-16T09:31:04.123Z",
-        "relatedKeywords": [
-          {
-            "keyword": "2027소득세법개정",
-            "monthlyPc": 5,
-            "monthlyMobile": 5,
-            "monthlyTotal": 10,
-            "competition": "낮음",
-            "averagePcClicks": 0,
-            "averageMobileClicks": 0
-          }
-        ],
-        "trends": [
-          {
-            "keyword": "2027 소득세법 개정",
-            "recentAverage": 0,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 0
-          },
-          {
-            "keyword": "2027소득세법개정",
-            "recentAverage": 0,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 0
-          }
-        ],
-        "warnings": [],
-        "representativeKeyword": "2027소득세법개정",
-        "monthlyPc": 5,
-        "monthlyMobile": 5,
-        "monthlyTotal": 10,
-        "competition": "낮음",
-        "volumeScore": 21
-      },
-      "isExistingTopic": false,
-      "score": 66,
-      "nearestExistingTitle": "정년연장 시행시기 총정리 (몇년생부터 적용될까)",
-      "nearestExistingPermalink": "/extension-of-retirement-age-timing-of-implementation/",
-      "similarity": 0.17142857142857143,
-      "duplicatePenalty": 0,
-      "riskPenalty": 12,
-      "sourcePenalty": 0
-    },
-    {
-      "longevityScore": 76,
-      "competitionAngle": "부산 지역 계량기 동파 예방과 신고·복구 연락 경로를 지역 규정 중심으로 정리",
-      "monetizationScore": 61,
-      "action": "new",
-      "monetizationSignal": "지역 생활서비스·수도요금·긴급복구 검색 수요",
-      "siteFitScore": 88,
-      "subKeywords": [
-        "부산 수도계량기 동파",
-        "부산 수도 동파 신고",
-        "계량기 동파 보온",
-        "부산 상수도 긴급복구"
+        "국세 사실증명 종류",
+        "소득금액증명 사실증명 차이",
+        "납세증명서 사실증명 차이",
+        "홈택스 제출서류"
       ],
       "riskLevel": "low",
-      "existingPost": "",
-      "demandScore": 75,
-      "riskNote": "기온과 지역별 대응반 운영은 계절 중 재확인 필요",
-      "topicType": "seasonal",
-      "freshnessScore": 86,
-      "category": "local-information",
-      "sourceTrustScore": 97,
-      "demandSignal": "부산시 상수도사업본부가 동파 예방과 긴급복구 절차를 안내",
-      "readerValue": "보온 방법, 계량기 이상 확인, 신고 시 전달할 정보를 지역 맞춤형으로 제공",
-      "title": "부산 수도계량기 동파 예방과 신고 방법, 보온재 지원 확인",
-      "keyword": "부산 수도계량기 동파",
-      "sources": [
-        {
-          "sourceType": "official",
-          "title": "부산광역시 상수도 사고 예방 안내",
-          "url": "https://www.busan.go.kr/depart/ahsaferule04",
-          "valid": false,
-          "status": 0,
-          "finalUrl": "",
-          "validationNote": "fetch failed"
-        },
-        {
-          "sourceType": "official",
-          "title": "부산시 겨울철 수도계량기 동파 대책",
-          "url": "https://www.busan.go.kr/nbtnewsBU/1706107?curPage=141&srchBeginDt=&srchEndDt=&srchKey=sj&srchText=",
-          "valid": true,
-          "status": 200,
-          "finalUrl": "https://www.busan.go.kr/nbtnewsBU/1706107?curPage=141&srchBeginDt=&srchEndDt=&srchKey=sj&srchText=",
-          "validationNote": ""
-        }
-      ],
-      "publishBy": "2026-12-18T09:00:00+09:00",
-      "whyNow": "겨울철 동파 대응이 진행 중이며 부산시의 예방·복구 안내가 확인됨",
-      "noveltyCovered": false,
-      "noveltyReason": "부산 수도계량기 동파 예방·신고를 다룬 기존 글이 없습니다.",
-      "naverDemand": {
-        "keyword": "부산 수도계량기 동파",
-        "measuredAt": "2026-12-16T09:31:05.713Z",
-        "relatedKeywords": [
-          {
-            "keyword": "부산수도계량기동파",
-            "monthlyPc": 5,
-            "monthlyMobile": 5,
-            "monthlyTotal": 10,
-            "competition": "높음",
-            "averagePcClicks": 0,
-            "averageMobileClicks": 0
-          }
-        ],
-        "trends": [
-          {
-            "keyword": "부산 수도계량기 동파",
-            "recentAverage": 0,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 0
-          },
-          {
-            "keyword": "부산수도계량기동파",
-            "recentAverage": 0,
-            "previousAverage": 0,
-            "changePercent": null,
-            "latestRatio": 0
-          }
-        ],
-        "warnings": [],
-        "representativeKeyword": "부산수도계량기동파",
-        "monthlyPc": 5,
-        "monthlyMobile": 5,
-        "monthlyTotal": 10,
-        "competition": "높음",
-        "volumeScore": 21
-      },
-      "isExistingTopic": false,
-      "score": 64,
-      "nearestExistingTitle": "2026 소상공인 비즈플러스카드 신청 방법 및 지원 대상: 1000만원 운영비 혜택 총정리",
-      "nearestExistingPermalink": "/2026-business-card-application/",
-      "similarity": 0.14285714285714285,
-      "duplicatePenalty": 0,
-      "riskPenalty": 0,
-      "sourcePenalty": 8
-    }
-  ],
-  "rejectedTopics": [
-    {
-      "longevityScore": 79,
-      "competitionAngle": "국세청 일괄제공 자체가 아니라 회사 등록·근로자 동의·자료 제공 단계별 오류 해결에 집중",
-      "monetizationScore": 82,
-      "action": "new",
-      "monetizationSignal": "연말정산·세무 서비스 광고 수요",
-      "siteFitScore": 83,
-      "subKeywords": [
-        "연말정산 일괄제공 근로자 동의",
-        "연말정산 회사 명단 등록",
-        "일괄제공 동의 안될 때",
-        "연말정산 자료 제공 일정"
-      ],
-      "riskLevel": "low",
-      "existingPost": "/year-end-tax-settlement-simplification/",
-      "demandScore": 88,
-      "riskNote": "기존 연말정산 일괄제공 글과 주제가 겹칠 가능성이 높아 오류 해결형으로만 채택 권장",
-      "topicType": "seasonal",
-      "freshnessScore": 94,
+      "existingPost": "/income-certificate-issuance-guide/",
+      "demandScore": 76,
+      "riskNote": "기관마다 요구 서류 명칭이 다를 수 있으므로 제출처 확인을 강조해야 함",
+      "topicType": "evergreen",
+      "freshnessScore": 70,
       "category": "tax-finance",
-      "sourceTrustScore": 99,
-      "demandSignal": "국세청이 2027년 1월 14일·19일·20~22일 단계별 일정을 공지",
-      "readerValue": "명단 등록 누락, 동의 미완료, 자료 제공 확인 문제를 체크리스트화",
-      "title": "연말정산 일괄제공 동의 안 될 때 확인할 순서와 회사 등록 일정",
-      "keyword": "연말정산 일괄제공 동의",
+      "sourceTrustScore": 98,
+      "demandSignal": "국세청이 민원증명별 온라인 발급 창구와 종류를 공개",
+      "readerValue": "소득금액증명과 신고사실없음 등 비슷한 서류를 잘못 발급하는 문제를 줄일 수 있음",
+      "title": "소득금액증명과 사실증명 차이, 제출용 국세서류 선택표",
+      "keyword": "소득금액증명 사실증명 차이",
       "sources": [
         {
           "sourceType": "official",
-          "title": "국세청 연말정산 일괄제공 서비스 안내",
-          "url": "https://ems.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610",
+          "title": "사실증명 발급",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000352&tp_seq=02",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://ems.nts.go.kr/nts/na/ntt/selectNttInfo.do?mi=2201&nttSn=1356610",
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000352&tp_seq=02",
           "validationNote": ""
         },
         {
           "sourceType": "official",
-          "title": "국세청",
-          "url": "https://www.nts.go.kr/",
+          "title": "민원증명 신청",
+          "url": "https://g.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8648&mi=13322",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://www.nts.go.kr/",
+          "finalUrl": "https://g.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8648&mi=13322",
           "validationNote": ""
         }
       ],
-      "publishBy": "2026-12-29T09:00:00+09:00",
-      "whyNow": "국세청이 2027년 1월 단계별 마감 일정을 공식 안내함",
+      "publishBy": "상시 발행 적합",
+      "whyNow": "사업자·근로자 모두 제출처별 증명서 혼동이 잦은 반복형 검색 의도다.",
       "noveltyCovered": true,
-      "noveltyReason": "연말정산 일괄제공 동의·회사 등록 일정은 기존 연말정산 간소화 일괄제공 서비스 신청 글과 동일한 핵심 과업입니다.",
+      "noveltyReason": "소득금액증명 발급과 사실증명 발급을 이미 다루는 기존 기사들이 있으며, 비교·선택표는 각 증명서 발급 intent의 변형입니다.",
       "naverDemand": {
-        "keyword": "연말정산 일괄제공 동의",
-        "measuredAt": "2026-12-16T09:31:06.701Z",
+        "keyword": "소득금액증명 사실증명 차이",
+        "measuredAt": "2026-12-17T01:47:34.729Z",
         "relatedKeywords": [
           {
-            "keyword": "연말정산일괄제공동의",
-            "monthlyPc": 1140,
-            "monthlyMobile": 400,
-            "monthlyTotal": 1540,
+            "keyword": "소득금액증명사실증명차이",
+            "monthlyPc": 5,
+            "monthlyMobile": 5,
+            "monthlyTotal": 10,
             "competition": "중간",
             "averagePcClicks": 0,
             "averageMobileClicks": 0
@@ -2522,92 +2321,284 @@
         ],
         "trends": [
           {
-            "keyword": "연말정산 일괄제공 동의",
-            "recentAverage": 49.18,
-            "previousAverage": 59.17,
-            "changePercent": -16.9,
-            "latestRatio": 80.53097
+            "keyword": "소득금액증명 사실증명 차이",
+            "recentAverage": 0,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 0
           },
           {
-            "keyword": "연말정산일괄제공동의",
-            "recentAverage": 49.18,
-            "previousAverage": 59.17,
-            "changePercent": -16.9,
-            "latestRatio": 80.53097
+            "keyword": "소득금액증명사실증명차이",
+            "recentAverage": 0,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 0
           }
         ],
         "warnings": [],
-        "representativeKeyword": "연말정산일괄제공동의",
-        "monthlyPc": 1140,
-        "monthlyMobile": 400,
-        "monthlyTotal": 1540,
+        "representativeKeyword": "소득금액증명사실증명차이",
+        "monthlyPc": 5,
+        "monthlyMobile": 5,
+        "monthlyTotal": 10,
         "competition": "중간",
-        "volumeScore": 64
+        "volumeScore": 21
       },
       "isExistingTopic": true,
-      "score": 73,
-      "nearestExistingTitle": "연말정산 간소화 일괄제공 서비스 신청 방법 총정리",
-      "nearestExistingPermalink": "/year-end-tax-settlement-simplification/",
-      "similarity": 0.3157894736842105,
-      "duplicatePenalty": 11,
+      "score": 65,
+      "nearestExistingTitle": "소득금액증명원 발급 방법과 홈택스·정부24 소득 조회기간",
+      "nearestExistingPermalink": "/income-certificate-issuance-guide/",
+      "similarity": 0.22727272727272727,
+      "duplicatePenalty": 8,
+      "riskPenalty": 0,
+      "sourcePenalty": 0
+    },
+    {
+      "longevityScore": 87,
+      "competitionAngle": "국세증명과 사실증명을 구분하고 홈택스·정부24별 발급 가능 종류를 비교",
+      "monetizationScore": 79,
+      "action": "new",
+      "monetizationSignal": "세무대리·사업자 금융·대출 서류 광고와 적합",
+      "siteFitScore": 94,
+      "subKeywords": [
+        "사실증명 13종",
+        "홈택스 사실증명 발급",
+        "정부24 사실증명",
+        "신고사실없음 증명"
+      ],
+      "riskLevel": "low",
+      "existingPost": "/national-tax-fact-certificate/",
+      "demandScore": 80,
+      "riskNote": "제출기관이 요구한 증명 종류와 발급 창구를 확인해야 함",
+      "topicType": "evergreen",
+      "freshnessScore": 72,
+      "category": "tax-finance",
+      "sourceTrustScore": 98,
+      "demandSignal": "정부24 민원 페이지가 13종 종류와 창구별 발급 가능 범위를 제시",
+      "readerValue": "신고사실없음·사업자등록사실여부 등 목적별 증명서를 잘못 신청하는 실수를 줄일 수 있음",
+      "title": "사실증명 13종 발급방법과 홈택스·정부24 차이",
+      "keyword": "사실증명 발급방법",
+      "sources": [
+        {
+          "sourceType": "official",
+          "title": "사실증명 발급",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000352&tp_seq=02",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=12100000352&tp_seq=02",
+          "validationNote": ""
+        },
+        {
+          "sourceType": "official",
+          "title": "민원증명 신청",
+          "url": "https://g.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8648&mi=13322",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://g.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=8648&mi=13322",
+          "validationNote": ""
+        }
+      ],
+      "publishBy": "상시 발행 적합",
+      "whyNow": "사업자·금융기관 제출 서류 수요가 반복되고 발급 창구별 차이가 명확하다.",
+      "noveltyCovered": true,
+      "noveltyReason": "국세 사실증명 13종 발급방법을 동일하게 다룹니다.",
+      "naverDemand": {
+        "keyword": "사실증명 발급방법",
+        "measuredAt": "2026-12-17T01:47:31.428Z",
+        "relatedKeywords": [
+          {
+            "keyword": "사실증명발급방법",
+            "monthlyPc": 10,
+            "monthlyMobile": 10,
+            "monthlyTotal": 20,
+            "competition": "높음",
+            "averagePcClicks": 0,
+            "averageMobileClicks": 0
+          }
+        ],
+        "trends": [
+          {
+            "keyword": "사실증명 발급방법",
+            "recentAverage": 0,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 0
+          },
+          {
+            "keyword": "사실증명발급방법",
+            "recentAverage": 0,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 0
+          }
+        ],
+        "warnings": [],
+        "representativeKeyword": "사실증명발급방법",
+        "monthlyPc": 10,
+        "monthlyMobile": 10,
+        "monthlyTotal": 20,
+        "competition": "높음",
+        "volumeScore": 26
+      },
+      "isExistingTopic": true,
+      "score": 62,
+      "nearestExistingTitle": "국세 사실증명 발급방법, 신고사실없음·사업자등록사실여부 등 13종",
+      "nearestExistingPermalink": "/national-tax-fact-certificate/",
+      "similarity": 0.42857142857142855,
+      "duplicatePenalty": 15,
+      "riskPenalty": 0,
+      "sourcePenalty": 0
+    },
+    {
+      "longevityScore": 76,
+      "competitionAngle": "모바일 주민등록증 발급 후 분실신고, 실물 분실신고, 재발급을 하나의 순서도로 제공",
+      "monetizationScore": 70,
+      "action": "new",
+      "monetizationSignal": "모바일 인증 앱·스마트폰 보안 서비스 광고",
+      "siteFitScore": 89,
+      "subKeywords": [
+        "모바일 신분증 분실신고",
+        "주민등록증 분실신고",
+        "모바일 주민등록증 정지",
+        "모바일 신분증 재발급"
+      ],
+      "riskLevel": "low",
+      "existingPost": "",
+      "demandScore": 74,
+      "riskNote": "모바일 신분증 홈페이지의 처리 상태와 주민센터 절차를 함께 확인해야 함",
+      "topicType": "evergreen",
+      "freshnessScore": 80,
+      "category": "civil-documents",
+      "sourceTrustScore": 99,
+      "demandSignal": "정부24가 모바일 주민등록증 분실 시 별도 분실신고 경로를 명시",
+      "readerValue": "휴대폰 또는 실물 신분증 분실 상황별로 먼저 해야 할 신고를 구분할 수 있음",
+      "title": "모바일 주민등록증 분실신고와 재발급 순서",
+      "keyword": "모바일 주민등록증 분실신고",
+      "sources": [
+        {
+          "sourceType": "official",
+          "title": "주민등록증 분실신고",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000019",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000019",
+          "validationNote": ""
+        },
+        {
+          "sourceType": "official",
+          "title": "모바일 주민등록증 발급·재발급",
+          "url": "https://m.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17410000052&HighCtgCD=A01004",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://m.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17410000052&HighCtgCD=A01004",
+          "validationNote": ""
+        }
+      ],
+      "publishBy": "상시 발행 적합",
+      "whyNow": "모바일 신분증 이용자가 휴대폰 분실·교체 시 처리 절차를 별도로 검색할 가능성이 높다.",
+      "noveltyCovered": true,
+      "noveltyReason": "후보 6의 모바일 주민등록증 재발급 주제와 중복됩니다.",
+      "naverDemand": {
+        "keyword": "모바일 주민등록증 분실신고",
+        "measuredAt": "2026-12-17T01:47:33.541Z",
+        "relatedKeywords": [
+          {
+            "keyword": "모바일주민등록증분실신고",
+            "monthlyPc": 5,
+            "monthlyMobile": 30,
+            "monthlyTotal": 35,
+            "competition": "낮음",
+            "averagePcClicks": 0,
+            "averageMobileClicks": 0
+          }
+        ],
+        "trends": [
+          {
+            "keyword": "모바일 주민등록증 분실신고",
+            "recentAverage": 85.19,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 100
+          },
+          {
+            "keyword": "모바일주민등록증분실신고",
+            "recentAverage": 85.19,
+            "previousAverage": 0,
+            "changePercent": null,
+            "latestRatio": 100
+          }
+        ],
+        "warnings": [],
+        "representativeKeyword": "모바일주민등록증분실신고",
+        "monthlyPc": 5,
+        "monthlyMobile": 30,
+        "monthlyTotal": 35,
+        "competition": "낮음",
+        "volumeScore": 31
+      },
+      "isExistingTopic": true,
+      "score": 62,
+      "nearestExistingTitle": "문화누리카드 분실시 대처방법 (분실신고, 재발급)",
+      "nearestExistingPermalink": "/culture-nuri-card-lost/",
+      "similarity": 0.3333333333333333,
+      "duplicatePenalty": 12,
       "riskPenalty": 0,
       "sourcePenalty": 0
     },
     {
       "longevityScore": 81,
-      "competitionAngle": "정부24 온라인 인감증명서의 발급 가능 용도와 방문 발급이 필요한 용도를 사례별로 구분",
-      "monetizationScore": 75,
+      "competitionAngle": "상속인이 아닌 방계혈족의 개별 조회 가능 경로를 통합신청과 분리해 설명",
+      "monetizationScore": 68,
       "action": "new",
-      "monetizationSignal": "부동산·금융·행정 서류 제출 검색 수요",
-      "siteFitScore": 85,
+      "monetizationSignal": "상속 행정·세무 상담 광고 적합성",
+      "siteFitScore": 87,
       "subKeywords": [
-        "온라인 인감증명서 사용처",
-        "인감증명서 인터넷 발급 불가",
-        "인감증명서 방문 발급",
-        "인감증명서 수수료"
+        "4촌 방계혈족 재산조회",
+        "상속인 금융거래 조회",
+        "안심상속 대상자",
+        "사망자 금융재산 조회"
       ],
       "riskLevel": "medium",
-      "existingPost": "/seal-certificate-online-issuance-guide/",
-      "demandScore": 85,
-      "riskNote": "기존 사이트의 인감증명서 일반 발급 글과 의도가 겹칠 위험이 있어 ‘온라인 사용처 구분’으로 차별화 필요",
+      "existingPost": "",
+      "demandScore": 72,
+      "riskNote": "상속순위 판단은 가족관계와 민법상 상속 관계에 따라 달라질 수 있음",
       "topicType": "evergreen",
       "freshnessScore": 75,
       "category": "civil-documents",
       "sourceTrustScore": 98,
-      "demandSignal": "정부24가 인터넷 발급과 방문 발급의 수수료·신청자격을 별도로 안내",
-      "readerValue": "온라인으로 발급해도 되는 경우와 주민센터에 가야 하는 경우를 빠르게 판단",
-      "title": "온라인 인감증명서 사용처와 방문 발급이 필요한 경우",
-      "keyword": "온라인 인감증명서 사용처",
+      "demandSignal": "정부24가 제4순위 방계혈족은 안심상속 통합신청 대상이 아니라고 안내",
+      "readerValue": "통합신청이 거절될 수 있는 상속인의 대체 조회 경로를 안내할 수 있음",
+      "title": "방계혈족 사망자 재산조회 방법과 상속인 금융거래 조회 절차",
+      "keyword": "방계혈족 재산조회",
       "sources": [
         {
           "sourceType": "official",
-          "title": "인감증명서 발급 정부24",
-          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000025",
+          "title": "안심상속 원스톱서비스",
+          "url": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001&tp_seq=01",
           "valid": true,
           "status": 200,
-          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000025",
+          "finalUrl": "https://www.gov.kr/mw/AA020InfoCappView.do?CappBizCD=17400000001&tp_seq=01",
           "validationNote": ""
         },
         {
           "sourceType": "official",
-          "title": "정부24 인감증명서 안내",
-          "url": "https://m.gov.kr/mw/AA020InfoCappView.do?CappBizCD=13100000025",
-          "valid": false,
-          "status": 0,
-          "finalUrl": "",
-          "validationNote": "fetch failed"
+          "title": "금융감독원 상속인 금융거래 조회",
+          "url": "https://www.fss.or.kr",
+          "valid": true,
+          "status": 200,
+          "finalUrl": "https://www.fss.or.kr/fss/main/main.do?menuNo=200000",
+          "validationNote": ""
         }
       ],
-      "publishBy": "상시 발행",
-      "whyNow": "온라인 발급 확대 이후 용도별 제한을 확인하려는 실무 검색 의도가 남아 있음",
+      "publishBy": "상시 발행 적합",
+      "whyNow": "최근 제도 변경 보도에서 방계혈족 관련 이용 범위가 함께 주목받고 있다.",
       "noveltyCovered": true,
-      "noveltyReason": "온라인 인감증명서 사용처와 방문 발급 여부는 기존 인감증명서 온라인 발급 글이 동일한 핵심 과업을 다룹니다.",
+      "noveltyReason": "후보 3의 안심상속 서비스 내 사망자·방계혈족 재산조회 및 금융거래 조회와 중복됩니다.",
       "naverDemand": {
-        "keyword": "온라인 인감증명서 사용처",
-        "measuredAt": "2026-12-16T09:31:06.199Z",
+        "keyword": "방계혈족 재산조회",
+        "measuredAt": "2026-12-17T01:47:34.035Z",
         "relatedKeywords": [
           {
-            "keyword": "온라인인감증명서사용처",
+            "keyword": "방계혈족재산조회",
             "monthlyPc": 5,
             "monthlyMobile": 5,
             "monthlyTotal": 10,
@@ -2618,14 +2609,14 @@
         ],
         "trends": [
           {
-            "keyword": "온라인 인감증명서 사용처",
+            "keyword": "방계혈족 재산조회",
             "recentAverage": 0,
             "previousAverage": 0,
             "changePercent": null,
             "latestRatio": 0
           },
           {
-            "keyword": "온라인인감증명서사용처",
+            "keyword": "방계혈족재산조회",
             "recentAverage": 0,
             "previousAverage": 0,
             "changePercent": null,
@@ -2633,7 +2624,7 @@
           }
         ],
         "warnings": [],
-        "representativeKeyword": "온라인인감증명서사용처",
+        "representativeKeyword": "방계혈족재산조회",
         "monthlyPc": 5,
         "monthlyMobile": 5,
         "monthlyTotal": 10,
@@ -2641,13 +2632,13 @@
         "volumeScore": 21
       },
       "isExistingTopic": true,
-      "score": 49,
-      "nearestExistingTitle": "인감증명서 인터넷 발급 방법과 온라인 불가 용도·수수료",
-      "nearestExistingPermalink": "/seal-certificate-online-issuance-guide/",
-      "similarity": 0.3333333333333333,
-      "duplicatePenalty": 12,
+      "score": 58,
+      "nearestExistingTitle": "2026 벌초대행 신청 방법과 가격, 산림조합 벌초도우미 조회",
+      "nearestExistingPermalink": "/2026-grave-mowing-service-application-price/",
+      "similarity": 0.25,
+      "duplicatePenalty": 9,
       "riskPenalty": 5,
-      "sourcePenalty": 8
+      "sourcePenalty": 0
     }
   ]
 }
